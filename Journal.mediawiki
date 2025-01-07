@@ -10,7 +10,11 @@ __TOC__
 === Progress ===
 
 ;Activity 1
-: I already had Docker installed from a previous job, however updating it proved to be more difficult than anticipated.
+: I already had Docker installed from a previous job, however updating it proved to be more difficult than anticipated. 
+
+The dashboard states it will install the update in the background, but it has been 2 hours and I see no change. A progress bar would be really nice.
+
+I know that I have struggled with Docker in the past. I hope it will not be a struggle for me this time.
 
 ;Activity 2
 : Notes ...
