@@ -31,7 +31,7 @@ Footnotes are pretty nice though<ref group="footnote">Hello from up there!</ref>
 
 === Task 2 ===
 
-My name is Annabella Bregazzi. 
+My name is Annabella Bregazzi (but I prefer to go by Bella). 
 
 I am in my final year as a Bioinformatics and Computational Biology (BCB) Specialist, and Computer Science (CS) Specialist. 
 
