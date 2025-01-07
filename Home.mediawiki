@@ -1,0 +1,21 @@
+This is the start of my wiki page.
+
+__TOC__
+
+== Plagiarism ==
+
+As per the outline, this is the first unit in my entry.
+
+The course describes a Full Disclosure Policy, which I find to be fair and more than reasonable.
+
+As per the plagiarism guidelines of this course, any citations will be referenced in the [[References | Reference]] section at the end of this wiki.
+
+== Task 1 ==
+
+
+
+== References ==
+
+...
+
+
