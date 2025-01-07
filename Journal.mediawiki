@@ -1,0 +1,7 @@
+This is the start of my journal!
+
+__TOC__
+
+== Docker ==
+
+This is the first module I will journal about.
