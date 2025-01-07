@@ -1,0 +1,1 @@
+I assume my copyright goes here. But what do I say?
