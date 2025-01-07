@@ -4,4 +4,17 @@ __TOC__
 
 == Docker ==
 
-This is the first module I will journal about.
+;Objective
+: To learn about Docker, and create a new image and container
+
+=== Progress ===
+
+;Activity 1
+: I already had Docker installed from a previous job, however updating it proved to be more difficult than anticipated.
+
+;Activity 2
+: Notes ...
+
+=== Conclusion ===
+
+...
