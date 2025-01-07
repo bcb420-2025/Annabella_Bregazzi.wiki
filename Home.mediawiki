@@ -8,14 +8,59 @@ As per the outline, this is the first unit in my entry.
 
 The course describes a Full Disclosure Policy, which I find to be fair and more than reasonable.
 
-As per the plagiarism guidelines of this course, any citations will be referenced in the [[#References | Reference]] section at the end of this wiki.
+As per the plagiarism guidelines of this course, any citations will be referenced in the [[Home#References | Reference]] section at the end of each respective wiki page where the sourced work is mentioned.
 
-== Task 1 ==
+== Preparatory Tasks ==
 
+=== Task 1 ===
 
+This task describes '''familiarizing''' myself with the wiki editing and interface. Although the ''beginning'' of my page, I still enjoy playing around with the <code>syntax</code>.
 
-== References ==
+There are some interesting features in WikiMedia <br/> that I look forward to using.
+
+* Lists (both bulleted, and numbered)
+# Sometimes differing styles within the same list!
+* Although the use case for this evades me...
+# But it is good to know it restarts the count unless
+# you have an immediately following numbered bullet.
+* (It appears these are not the same list after all...)
+
+I really wish <u>signatures were a part of wikimedia</u>.
+
+Footnotes are pretty nice though<ref group="footnote">Hello from up there!</ref>.
+
+=== Task 2 ===
+
+My name is Annabella Bregazzi. 
+
+I am in my final year as a Bioinformatics and Computational Biology (BCB) Specialist, and Computer Science (CS) Specialist. 
+
+My email address is annabella.bregazzi@mail.utoronto.ca
+
+Unfortunately, categories are not supported in wikimedia... Same with the copyright template...
+
+However, I have begun my [[Journal]] page, and my [[insights!]] page.
+
+=== Task 3 ===
+
+See [[insights!]]
+
+=== Task 4 ===
+
+Some plagiarism readings...
+
+Here I will demonstrate some examples of proper citation. (TO BE COMPLETED...)
+
+a procedure in the methods section of a journal article, as you would cite it in a technical report;
+a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code;
+some contents from a classmate’s journal that you incorporate into your own journal.
 
 ...
 
+== Notes ==
 
+<references group="footnote"/>
+
+== References ==
+
+<references/>
