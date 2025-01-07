@@ -1,0 +1,7 @@
+====<Insights>====
+ 
+<context... >
+;<insight>
+:<date>
+ 
+{{Vspace}}
