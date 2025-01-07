@@ -1,7 +1,7 @@
-====<Insights>====
- 
-<context... >
-;<insight>
-:<date>
- 
-{{Vspace}}
+__TOC__
+
+=== Confusion ===
+
+I find templates quite confusing. I wonder if they are available for MediaWiki. Although I have run out of time, I have learned a lot today about wiki's, and MediaWiki. I am also quite confused what my insights and journal entries are supposed to look like, or what they must contain. I am sure I will get more information as time goes on...
+
+'''Dated:''' ''Tuesday, January 7th, 2025''
