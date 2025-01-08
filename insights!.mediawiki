@@ -2,6 +2,12 @@ __TOC__
 
 === Confusion ===
 
-I find templates quite confusing. I wonder if they are available for MediaWiki. Although I have run out of time, I have learned a lot today about wiki's, and MediaWiki. I am also quite confused about what my insights and journal entries are supposed to look like, or what they must contain. I am sure I will get more clarity as time goes on...
+I find templates quite confusing. I wonder if they are available for MediaWiki. Although I have run out of time, I have learned a lot today about wikis, and MediaWiki. I am also quite confused about what my insights and journal entries are supposed to look like, or what they must contain. I am sure I will get more clarity as time goes on...
+
+'''Dated:''' ''Tuesday, January 7th, 2025''
+
+=== Docker ===
+
+Docker seems brittle and not very well maintained from what I have seen so far. I really do think the idea of encapsulating applications or services as opposed to entire "machines" is smart, however Docker seems to be so finnicky and I have had various coworkers groan at the mention of Docker. However, its power is likely worth the pain.
 
 '''Dated:''' ''Tuesday, January 7th, 2025''
