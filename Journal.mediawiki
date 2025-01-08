@@ -2,10 +2,12 @@ This is the start of my journal!
 
 __TOC__
 
-== Docker ==
+= Docker =
+
+== Installation ==
 
 ;Objective
-: To learn more about Docker through practice.
+: To pull the base image successfully.
 
 === Progress ===
 
@@ -31,4 +33,4 @@ Now Docker is set up and ready to go.
 
 === Conclusion ===
 
-...
+Installing Docker was not difficult, neither was pulling the base image. It is just one command and seemingly can be run from any directory via a terminal. Docker appeared to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences.
