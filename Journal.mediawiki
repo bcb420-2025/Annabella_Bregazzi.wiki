@@ -19,9 +19,10 @@ After installation, I used the command for my M1 chip Mac:
 
 : <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
 
-which ran a series of downloads, followed by extractions. After about 5 minutes, it resulted in 
+which ran a series of downloads, followed by extractions. After about 5 minutes, it resulted in the following error message on the dashboard:
 
-<img width="40vh" alt="image" src="https://github.com/user-attachments/assets/45332655-b700-4975-b850-71a486e7f461" />
+<img alt="integrity_issue" src="https://github.com/user-attachments/assets/62dd7bee-c0d6-459a-ab9e-671ca22342fe" />
+
 
 === Conclusion ===
 
