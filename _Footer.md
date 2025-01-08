@@ -1,1 +1,1 @@
-I assume my copyright goes here. But what do I say?
+Except where otherwise noted, code on this wiki is licensed under the [[MIT Open Source License | https://tlo.mit.edu/understand-ip/exploring-mit-open-source-license-comprehensive-guide]] and content is licensed under the [[Creative Commons Attribution 4.0 International License | https://creativecommons.org/licenses/by/4.0/]].
