@@ -27,7 +27,7 @@ There are some interesting features in MediaWiki <br/> that I look forward to us
 
 I really wish <u>signatures were a part of MediaWiki</u>.
 
-Footnotes are pretty nice though<ref group="footnote">Hello from up there!</ref>.
+Footnotes are pretty nice though<ref group="note">Hello from up there!</ref>.
 
 === Task 2 ===
 
@@ -59,9 +59,9 @@ some contents from a classmate’s journal that you incorporate into your own jo
 
 ...
 
-== Notes ==
+== Footnotes ==
 
-<references group="footnote"/>
+<references group="note"/>
 
 == References ==
 
