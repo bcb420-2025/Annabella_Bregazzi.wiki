@@ -23,6 +23,11 @@ which ran a series of downloads, followed by extractions. After about 5 minutes,
 
 <img alt="integrity_issue" src="https://github.com/user-attachments/assets/62dd7bee-c0d6-459a-ab9e-671ca22342fe" />
 
+Upon repairing with admin privileges, the image has appeared in the dashboard and seems to mimic the same layers as the version online which I pulled.
+
+<img alt="base_image" src="https://github.com/user-attachments/assets/99f45edf-b74b-4df7-9b29-ff420bc2c4ef" />
+
+Now Docker is set up and ready to go.
 
 === Conclusion ===
 
