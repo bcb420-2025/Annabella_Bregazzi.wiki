@@ -5,19 +5,23 @@ __TOC__
 == Docker ==
 
 ;Objective
-: To learn about Docker, and create a new image and container
+: To learn more about Docker through practice.
 
 === Progress ===
 
 ;Activity 1
-: I already had Docker installed from a previous job, however updating it proved to be more difficult than anticipated. 
-
-The dashboard states it will install the update in the background, but it has been 2 hours and I see no change. A progress bar would be really nice.
-
-I know that I have struggled with Docker in the past. I hope it will not be a struggle for me this time.
+: I already had Docker installed from a previous job, however updating it proved to be more difficult than anticipated. The dashboard states it will install the update in the background, but it has been 2 hours and I see no change. A progress bar would be really nice. I know that I have struggled with Docker in the past. I hope it will not be a struggle for me this time.
 
 ;Activity 2
-: Notes ...
+: After hours and no progress in letting installation work through the dashboard, I uninstalled Docker and reinstalled the latest version. I found that quite a few [[others | https://forums.docker.com/t/docker-desktop-wont-update/136074]] share my problem. At the moment, uninstalling and reinstalling seems like the best option for everyone.
+
+After installation, I used the command for my M1 chip Mac:
+
+: <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
+
+which ran a series of downloads, followed by extractions. After about 5 minutes, it resulted in 
+
+<img width="40vh" alt="image" src="https://github.com/user-attachments/assets/45332655-b700-4975-b850-71a486e7f461" />
 
 === Conclusion ===
 
