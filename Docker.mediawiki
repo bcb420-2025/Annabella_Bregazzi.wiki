@@ -53,10 +53,10 @@ Upon repairing with admin privileges, the image has appeared in the dashboard an
 
 Docker appears to be set up and ready to go, with the base image pulled successfully.
 
-=== Conclusion ===
+== Conclusion ==
 
 Installing Docker was not difficult and neither was pulling the base image. It is just one command and seemingly can be run from any directory via a terminal. The errors seemed to be resolved, however I will know for sure once I work with Docker more.
 
-=== Outlook ===
+== Outlook ==
 
 Docker appears to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences.
