@@ -1,4 +1,6 @@
-__NOTOC__
+Entry 2 of [[Home#Journal | Journal]]
+
+__TOC__
 
 = Docker =
 
