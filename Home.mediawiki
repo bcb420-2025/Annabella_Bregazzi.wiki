@@ -25,7 +25,7 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 |-
 | 1. || [[MediaWiki | Account set-up and preparatory materials]] || ''Tuesday, January 7<sup>th</sup>, 2025''
 |-
-| 2. || [[Docker | Updating/installing Docker, and pulling the base image]] || ''Tuesday, January 7<sup>th</sup>, 2025''
+| 2. || [[Docker | Getting started with Docker]] || ''Tuesday, January 7<sup>th</sup>, 2025''
 |-
 | 3. || ... || ...
 |}
