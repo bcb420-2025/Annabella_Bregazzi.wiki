@@ -7,11 +7,14 @@ __TOC__
 == Installation ==
 
 ;Objective
-: To update/install Docker and pull the base image.
+: To update/install Docker.
 
-'''Estimated Time:''' ''1 hour''
-
-'''Actual Time:''' ''6 hours''
+{| class="wikitable" style="margin:auto"
+|-
+| '''Estimated Time''' || '''Actual Time'''
+|-
+| ''1 hour'' || ''6 hours''
+|}
 
 === Progress ===
 
@@ -21,13 +24,28 @@ __TOC__
 ;Activity 2
 : After hours and no progress in letting installation work through the dashboard, I uninstalled Docker and reinstalled the latest version. I found that quite a few [[others | https://forums.docker.com/t/docker-desktop-wont-update/136074]] shared my problem. At the moment, uninstalling and reinstalling seems like the best option for everyone.
 
-After installation, I used the specified command for my M1 chip Mac:
+== Pulling ==
+
+;Objective
+: To pull the base image.
+
+{| class="wikitable" style="margin:auto"
+|-
+| '''Estimated Time''' || '''Actual Time'''
+|-
+| ''1 hour'' || ''6 hours''
+|}
+
+=== Progress ===
+
+;Activity 1
+: I used the specified command for my M1 chip Mac:
 
 : <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
 
 which ran a series of downloads, followed by extractions. After about 5 minutes, it resulted in the following error message on the dashboard:
 
-<img alt="integrity_issue" src="https://github.com/user-attachments/assets/62dd7bee-c0d6-459a-ab9e-671ca22342fe" />
+<img alt="integrity_issue" src="https://github.com/user-attachments/assets/62dd7bee-c0d6-459a-ab9e-671ca22342fe" width="40vw" />
 
 Upon repairing with admin privileges, the image has appeared in the dashboard and seems to mimic the same layers as the version online which I pulled.
 
@@ -37,4 +55,8 @@ Docker appears to be set up and ready to go, with the base image pulled successf
 
 === Conclusion ===
 
-Installing Docker was not difficult and neither was pulling the base image. It is just one command and seemingly can be run from any directory via a terminal. Docker appears to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences.
+Installing Docker was not difficult and neither was pulling the base image. It is just one command and seemingly can be run from any directory via a terminal. The errors seemed to be resolved, however I will know for sure once I work with Docker more.
+
+=== Outlook ===
+
+Docker appears to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences.
