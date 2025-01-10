@@ -1,5 +1,11 @@
 __TOC__
 
+=== Pet Peeves ===
+
+I am frustrated by the reference tag links not working. I wanted to include separate sections for footnotes and references, but I cannot get the links to work for even just one section of references. I posted a question about it on the discussion board, so I hope I can get some help and resolution soon since I keep trying to fix it and research what I can do to fix it but end up with extension requirements I cannot implement to this particular form of wiki on GitHub. In a similar vein, I cannot figure out how to change the colour of text in my Journal table, which I thought would be fun for colour coding my entries. I didn't give it too much thought when it didn't work beyond a couple more tries because I am hoping the resolution of the reference issue will give me a better idea at how to debug issues like this.
+
+'''Dated:''' ''Thursday, January 9th, 2025''
+
 === Confusion ===
 
 I find templates quite confusing. I wonder if they are available for MediaWiki. Although I have run out of time, I have learned a lot today about wikis, and MediaWiki. I am also quite confused about what my insights and journal entries are supposed to look like, or what they must contain. I am sure I will get more clarity as time goes on...
