@@ -9,6 +9,10 @@ __TOC__
 ;Objective
 : To update/install Docker and pull the base image.
 
+'''Estimated Time:''' ''1 hour''
+
+'''Actual Time:''' ''6 hours''
+
 === Progress ===
 
 ;Activity 1
