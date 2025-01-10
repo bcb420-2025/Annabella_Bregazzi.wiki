@@ -4,9 +4,12 @@ __TOC__
 
 == Preparatory Tasks ==
 
-'''Estimated Time:''' ''3 hours''
-
-'''Actual Time:''' ''6 hours''
+{| class="wikitable" style="margin:auto"
+|-
+| '''Estimated Time''' || '''Actual Time'''
+|-
+| ''3 hours'' || ''6 hours''
+|}
 
 === Task 1 ===
 
