@@ -32,6 +32,8 @@ Footnotes/citations are pretty nice though<ref>Hello from up there!</ref>. Altho
 
 === Task 2 ===
 
+Also, see [[Home]]
+
 {| class="wikitable" style="margin:auto"
 |-
 | My name is Annabella Bregazzi, I go by Bella
