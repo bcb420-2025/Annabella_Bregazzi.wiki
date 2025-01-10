@@ -6,9 +6,10 @@ __NOTOC__
 
 This task describes '''familiarizing''' myself with the wiki editing and interface. Although the ''beginning'' of my page, I still enjoy playing around with the <code>syntax</code>.
 
-There are some interesting features in MediaWiki <br/> that I look forward to using.
-
-
+{| class="wikitable" style="margin:auto"
+|-
+| There are some interesting features || I look forward to using
+|}
 
 * Lists can be bulleted,
 # or numbered,
