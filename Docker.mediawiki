@@ -2,61 +2,83 @@ Entry 2 of [[Home#Journal | Journal]]
 
 __TOC__
 
-= Docker =
-
-== Installation ==
+= Using Docker =
 
 ;Objective
-: To update/install Docker.
+: To update/install Docker, add additional libraries, create a container, and create a 5 by 10 matrix of random integers to compute the fold change of each gene as described by the assignment.
 
 {| class="wikitable" style="margin:auto"
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''20 minutes'' || ''6 hours''
+| ''1 hour'' || ''6 hours''
 |}
 
-=== Progress ===
+== Progress ==
 
-;Activity 1
+;Updating
 : I already had Docker installed from a previous job, however updating it proved to be more difficult than anticipated. The dashboard states it will install the update in the background, but it has been 2 hours and I see no change. A progress bar would be really nice, or any such indication the update is working. If this exists, a message of failure or timeout would have been handy. I know that I have struggled with the fragility of Docker in the past, so I hope it will not be a struggle for me this time.
 
-;Activity 2
+;Installation
 : After hours and no progress in letting installation work through the dashboard, I uninstalled Docker and reinstalled the latest version. I found that quite a few [[others | https://forums.docker.com/t/docker-desktop-wont-update/136074]] shared my problem. At the moment, uninstalling and reinstalling seems like the best option for everyone.
 
-== Pulling ==
+;Add additional libraries to the image
+: 
 
-;Objective
-: To pull the base image.
-
-{| class="wikitable" style="margin:auto"
-|-
-| '''Estimated Time''' || '''Actual Time'''
-|-
-| ''10 minutes'' || ''15 minutes''
-|}
-
-=== Progress ===
-
-;Activity 1
+;Pulling the base image
 : I used the specified command for my M1 chip Mac:
 
-: <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
+: $ <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
 
-which ran a series of downloads, followed by extractions. After about 5 minutes, it resulted in the following error message on the dashboard:
+: which ran a series of downloads, followed by extractions. After about 5 minutes, it resulted in the following error message on the dashboard:
 
 <img alt="integrity_issue" src="https://github.com/user-attachments/assets/62dd7bee-c0d6-459a-ab9e-671ca22342fe" width="40vw" />
 
-Upon repairing with admin privileges, the image has appeared in the dashboard and seems to mimic the same layers as the version online which I pulled.
+: Upon repairing with admin privileges, the image has appeared in the dashboard and seems to mimic the same layers as the online base image.
 
-<img alt="base_image" src="https://github.com/user-attachments/assets/99f45edf-b74b-4df7-9b29-ff420bc2c4ef" />
+;Adding a Dockerfile
+: I created a Dockerfile and added the installation instructions for the required additional packages. I am not sure if I did it correctly since it outlines the creation of the image, but I found the image to start up without a Dockerfile--so maybe I made an additional one that is not being used. Regardless, my Dockerfile contains the following command to install those packages:
 
-Docker appears to be set up and ready to go, with the base image pulled successfully.
+: <code>RUN R -e 'BiocManager::install(c("DESeq2","pheatmap","enrichplot"))'</code>
+
+;Running the image
+: In my designated directory, I ran
+
+: $ <code>docker run -e PASSWORD=Password123 -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2025-arm64</code>
+
+: which successfully started up a Container for this Image. At this point, I navigated to <code>localhost:8787</code> and was correctly prompted with the authorization page. After logging in, 
+
+{| class="wikitable" style="margin:auto"
+|-
+| '''Username''' || ''rstudio''
+|-
+| '''Password''' || ''Password123''
+|}
+
+: the RStudio server appeared in my browser.
+
+;Creating a basic RNotebook
+: Using the RStudio interface, I created a new RNotebook and started generating a toy matrix of random integers using <code>sample()</code> of numbers from 1 to 100 with replacement.
+
+```r
+toy_matrix <- matrix(sample(1:100, 50, replace=TRUE), nrow=5, ncol=10)
+
+colnames(toy_matrix) = c("cond1", "cond2", "cond3", "cond4", "cond5", "ctrl1", "ctrl2", "ctrl3", "ctrl4", "ctrl5")
+rownames(toy_matrix) = c("gene1", "gene2", "gene3", "gene4", "gene5")
+
+condavg <- rowMeans(toy_matrix[,c("cond1", "cond2", "cond3", "cond4", "cond5")])
+ctrlavg <- rowMeans(toy_matrix[,c("ctrl1", "ctrl2", "ctrl3", "ctrl4", "ctrl5")])
+
+fc <- condavg / ctrlavg
+fc
+```
+
+I saved the RNotebook and pushed it to my GitHub repository along with my Dockerfile.
 
 == Conclusion ==
 
-Installing Docker was not difficult and neither was pulling the base image. It is just one command and seemingly can be run from any directory via a terminal. The errors seemed to be resolved, however I will know for sure once I work with Docker more.
+Installing Docker was not difficult and neither was pulling the base image. It is just one command and seemingly can be run from any directory via a terminal. Running RStudio within Docker was streamlined. There were a lot of dependency problems apparent, and installing from the server took a lot longer than if I were to do it locally, but this may be due to my naivety.
 
 == Outlook ==
 
-Docker appears to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences.
+Docker appears to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences. The RStudio server was nice and I understand the benefits to having a controlled environment encapsulating the application. I need to work more with Dockerfile and maybe create my own Image to better understand how Dockerfiles and Containers work. However, I am feeling optimistic about Docker which is surprising for me!
