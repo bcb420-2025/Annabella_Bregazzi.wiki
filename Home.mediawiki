@@ -12,9 +12,9 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 ! style="color:green" | Entry 
 ! style="color:red" | Date
 |-
-| 1. || [[MediaWiki | Familiarizing myself with MediaWiki, and preparatory materials]] || Example
+| 1. || [[MediaWiki | Familiarizing myself with MediaWiki, and preparatory materials]] || Tuesday, January 7<sup>th</sup>, 2025
 |-
-| 2. || [[Docker | Updating/installing Docker, and accessing the base image]] || Example
+| 2. || [[Docker | Updating/installing Docker, and accessing the base image]] || Tuesday, January 7<sup>th</sup>, 2025
 |-
 | 3. || ... || ...
 |}
