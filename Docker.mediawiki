@@ -1,0 +1,34 @@
+__NOTOC__
+
+= Docker =
+
+== Installation ==
+
+;Objective
+: To pull the base image successfully.
+
+=== Progress ===
+
+;Activity 1
+: I already had Docker installed from a previous job, however updating it proved to be more difficult than anticipated. The dashboard states it will install the update in the background, but it has been 2 hours and I see no change. A progress bar would be really nice. I know that I have struggled with Docker in the past. I hope it will not be a struggle for me this time.
+
+;Activity 2
+: After hours and no progress in letting installation work through the dashboard, I uninstalled Docker and reinstalled the latest version. I found that quite a few [[others | https://forums.docker.com/t/docker-desktop-wont-update/136074]] share my problem. At the moment, uninstalling and reinstalling seems like the best option for everyone.
+
+After installation, I used the command for my M1 chip Mac:
+
+: <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
+
+which ran a series of downloads, followed by extractions. After about 5 minutes, it resulted in the following error message on the dashboard:
+
+<img alt="integrity_issue" src="https://github.com/user-attachments/assets/62dd7bee-c0d6-459a-ab9e-671ca22342fe" />
+
+Upon repairing with admin privileges, the image has appeared in the dashboard and seems to mimic the same layers as the version online which I pulled.
+
+<img alt="base_image" src="https://github.com/user-attachments/assets/99f45edf-b74b-4df7-9b29-ff420bc2c4ef" />
+
+Now Docker is set up and ready to go.
+
+=== Conclusion ===
+
+Installing Docker was not difficult, neither was pulling the base image. It is just one command and seemingly can be run from any directory via a terminal. Docker appeared to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences.
