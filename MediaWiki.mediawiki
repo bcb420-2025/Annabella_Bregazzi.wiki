@@ -111,7 +111,7 @@ Upon browsing around, the biosynthesis and biocomputation topics under Synthetic
 
 {| class="wikitable" style="margin:auto"
 |+ Bioinformatics Forums
-| Forum || Link || Topic of Interest
+! Forum !! Link !! Topic of Interest
 |-
 | BioStars || https://www.biostars.org/ || [[Thoughts on auto-segmentation of metastases using Deep Learning | https://www.biostars.org/p/9607544/]]
 |- 
