@@ -8,7 +8,7 @@ __NOTOC__
 |-
 | Email || annabella.bregazzi@mail.utoronto.ca
 |-
-| Programs || Bioinformatics and Computational Biology (BCB) Specialist, Computer Science (CS) Specialist
+| Programs || Bioinformatics and Computational Biology (BCB) Specialist, <br/>Computer Science (CS) Specialist
 |}
 
 == Plagiarism ==
