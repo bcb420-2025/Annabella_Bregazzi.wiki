@@ -13,7 +13,7 @@ __TOC__
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''1 hour'' || ''6 hours''
+| ''20 minutes'' || ''6 hours''
 |}
 
 === Progress ===
@@ -33,7 +33,7 @@ __TOC__
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''1 hour'' || ''6 hours''
+| ''10 minutes'' || ''15 minutes''
 |}
 
 === Progress ===
