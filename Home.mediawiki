@@ -1,5 +1,16 @@
 __NOTOC__
 
+== Personal ==
+
+{| class="wikitable" style="margin:auto"
+|-
+| Name || Annabella (Bella) Bregazzi
+|-
+| Email || annabella.bregazzi@mail.utoronto.ca
+|-
+| Programs || Bioinformatics and Computational Biology (BCB) Specialist, Computer Science (CS) Specialist
+|}
+
 == Plagiarism ==
 
 The course describes a Full Disclosure Policy, which I find to be fair and more than reasonable. As per the plagiarism guidelines of this course, any citations will be referenced in the reference section at the end of each respective wiki page where the sourced work is mentioned.
