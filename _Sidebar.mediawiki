@@ -1,5 +1,5 @@
 * [[Home]]
 * Journal
-** [[MediaWiki]]
+** [[Prep]]
 ** [[Docker]]
 * [[insights!]]
