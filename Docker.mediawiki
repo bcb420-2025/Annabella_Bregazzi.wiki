@@ -22,9 +22,6 @@ __TOC__
 ;Installation
 : After hours and no progress in letting installation work through the dashboard, I uninstalled Docker and reinstalled the latest version. I found that quite a few [[others | https://forums.docker.com/t/docker-desktop-wont-update/136074]] shared my problem. At the moment, uninstalling and reinstalling seems like the best option for everyone.
 
-;Add additional libraries to the image
-: 
-
 ;Pulling the base image
 : I used the specified command for my M1 chip Mac:
 
