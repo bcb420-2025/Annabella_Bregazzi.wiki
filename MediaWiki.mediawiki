@@ -19,11 +19,11 @@ This task describes '''familiarizing''' myself with the wiki editing and interfa
 
 I really wish <u>signatures were a part of MediaWiki</u>.
 
-Footnotes are pretty nice though<ref group="note">Hello from up there!</ref>.
+Footnotes/citations are pretty nice though<ref>Hello from up there!</ref>. Although the links do not work and I am having trouble debugging this.
 
 === Task 2 ===
 
-My name is Annabella Bregazzi (but I prefer to go by Bella). 
+My name is Annabella Bregazzi, but I go by Bella.
 
 I am in my final year as a Bioinformatics and Computational Biology (BCB) Specialist, and Computer Science (CS) Specialist. 
 
@@ -31,7 +31,7 @@ My email address is annabella.bregazzi@mail.utoronto.ca
 
 Unfortunately, categories are not supported in MediaWiki... Same with the copyright template...
 
-However, I have begun my [[Journal]] page, and my [[insights!]] page.
+However, I have begun my [[Home#Journal | Journal]] with this being my first entry, and my [[insights!]] page.
 
 === Task 3 ===
 
@@ -50,10 +50,6 @@ a piece of code you found in a StackOverflow article, as you would put it as a c
 some contents from a classmate’s journal that you incorporate into your own journal.
 
 ...
-
-== Footnotes ==
-
-<references group="note"/>
 
 == References ==
 
