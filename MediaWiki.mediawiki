@@ -1,6 +1,10 @@
-__NOTOC__
+__TOC__
 
 == Preparatory Tasks ==
+
+'''Estimated Time:''' ''3 hours''
+
+'''Actual Time:''' ''5 hours''
 
 === Task 1 ===
 
@@ -29,7 +33,7 @@ I am in my final year as a Bioinformatics and Computational Biology (BCB) Specia
 
 My email address is annabella.bregazzi@mail.utoronto.ca
 
-Unfortunately, categories are not supported in MediaWiki... Same with the copyright template...
+Unfortunately, categories are not supported in MediaWiki... Same with the copyright template... I did use the preparatory readings to create a copyright footer of my own. I will wait for more guidance if this is not up to par.
 
 However, I have begun my [[Home#Journal | Journal]] with this being my first entry, and my [[insights!]] page.
 
@@ -45,11 +49,21 @@ Some plagiarism readings...
 
 Here I will demonstrate some examples of proper citation. (TO BE COMPLETED...)
 
-a procedure in the methods section of a journal article, as you would cite it in a technical report;
-a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code;
-some contents from a classmate’s journal that you incorporate into your own journal.
+* A procedure in the methods section of a journal article<ref>Author, A. A., Author, B. B., & Author, C. C. (Year). Title of article. Title of Periodical, volume number(issue number), pages. https://doi.org/xx.xxx/yyyy.</ref>.
+* <code>A piece of code found in a StackOverflow article</code><ref>Author, A. A. (Month, Year). StackOverFlow Article Name. Retrieved from https://stackoverflow.com/help/licensing on Month Day, Year.</ref>
+* Some contents from a classmate's journal.<ref>Student, A. A. (Month, Year). Wiki Name. Page. https://github.com/bcb420-2025/Example_Student/wiki.</ref>
 
-...
+=== Task 5 ===
+
+I just backed up my Mac to my hard drive using Time Machine. I do have my work existing on iCloud Drive so I am not as concerned about losing my local work since the important stuff will always be available in the cloud.
+
+=== Task 6 ===
+
+After reading articles, having backed up everything to my hard drive and important files to iCloud Drive, I believe I am comfortable with the current back-up system I have implemented.
+
+=== Task 7 ===
+
+
 
 == References ==
 
