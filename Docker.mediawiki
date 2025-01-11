@@ -31,7 +31,7 @@ __TOC__
 
 <img alt="integrity_issue" src="https://github.com/user-attachments/assets/62dd7bee-c0d6-459a-ab9e-671ca22342fe" width="40vw" />
 
-: Upon repairing with admin privileges, the image has appeared in the dashboard and seems to mimic the same layers as the online base image.
+: Upon repairing with admin privileges, the image appeared and seemed to mimic the same layers as the online base image.
 
 ;Adding a Dockerfile
 : I created a Dockerfile and added the installation instructions for the required additional packages. I am not sure if I did it correctly since it outlines the creation of the image, but I found the image to start up without a Dockerfile--so maybe I made an additional one that is not being used. Regardless, my Dockerfile contains the following command to install those packages:
