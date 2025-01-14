@@ -2,7 +2,7 @@ Entry 4 of [[Home#Journal | Journal]]
 
 __TOC__
 
-== BioInfo Basics ==
+== Bioinfo Basics ==
 
 {| class="wikitable" style="margin:auto"
 |-
