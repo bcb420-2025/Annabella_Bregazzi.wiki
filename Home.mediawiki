@@ -27,5 +27,7 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 |-
 | 2. || [[Docker | Getting started with Docker]] || ''Tuesday, January 7<sup>th</sup>, 2025''
 |-
-| 3. || ... || ...
+| 3. || [[R Basics | R Basics]] || ''Tuesday, January 14<sup>th</sup>, 2025''
+|-
+| 4. || [[BioInfo Basics | BioInformatics Basics]] || ''Tuesday, January 14<sup>th</sup>, 2025''
 |}
