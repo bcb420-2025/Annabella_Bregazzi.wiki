@@ -3,5 +3,5 @@
 ** [[Prep]]
 ** [[Docker]]
 ** [[R Basics]]
-** [[BioInfo Basics]]
+** [[Bioinfo Basics]]
 * [[insights!]]
