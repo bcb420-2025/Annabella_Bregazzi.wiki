@@ -11,11 +11,29 @@ __TOC__
 | ''1 hour'' || ''1 hour''
 |}
 
+Following [[this material | https://bcb420-2025.github.io/R_basics/]]
+
 === Task 1 ===
 
-This task describes '''familiarizing''' myself with the wiki editing and interface. Although the ''beginning'' of my page, I still enjoy playing around with the <code>syntax</code>.
+I have already installed R from prior courses and work.
+
+=== Task 2 ===
+
+I have also already installed RStudio.
+
+=== Task 3 ===
+
+I have ALSO already installed Docker as per [[Docker]].
+
+=== Task 4 ===
 
 {| class="wikitable" style="margin:auto"
 |-
-| There are some interesting features || I look forward to using
+| Packages || https://cran.r-project.org/web/packages/
+|-
+| Views || https://cran.r-project.org/web/views/
 |}
+
+<code>library()</code>
+- Lists available packages currently installed
+- Can be used to load available libraries
