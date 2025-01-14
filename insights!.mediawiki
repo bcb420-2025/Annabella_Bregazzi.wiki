@@ -1,5 +1,11 @@
 __TOC__
 
+=== Mock Quiz ===
+
+The mock quiz today was trickier than I expected. Especially since you can only do each command in one line of code and I normally use dplyr for my data frame management. So to not be able to use that, I was surprised. After taking up the quiz, the answers make sense and are good to know. I am glad we got to do the mock quiz so I know what to expect in the real quiz next week!
+
+'''Dated:''' ''Tuesday, January 14th, 2025''
+
 === Discussion Board ===
 
 Nobody responded to my discussion post for help on MediaWiki syntax and it has been 5 days! I wish we had a Piazza... I am curious about the mock quiz in today's lecture. I am wondering if maybe the discussion board will be brought up then as well. Fingers crossed!
