@@ -79,3 +79,5 @@ Installing Docker was not difficult and neither was pulling the base image. It i
 == Outlook ==
 
 Docker appears to be brittle in some respects, but I believe in its ability outweighing these initial inconveniences. The RStudio server was nice and I understand the benefits to having a controlled environment encapsulating the application. I need to work more with Dockerfile and maybe create my own Image to better understand how Dockerfiles and Containers work. However, I am feeling optimistic about Docker which is surprising for me!
+
+[[Docker | Top of page]]
