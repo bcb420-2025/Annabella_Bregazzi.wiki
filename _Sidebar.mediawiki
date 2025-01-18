@@ -1,7 +1,7 @@
 * [[Home]]
 * Journal
-** [[Prep]]
-** [[Docker]]
-** [[R Basics]]
-** [[Bioinfo Basics]]
+*# [[Prep]]
+*# [[Docker]]
+*# [[R Basics]]
+*# [[Bioinfo Basics]]
 * [[insights!]]
