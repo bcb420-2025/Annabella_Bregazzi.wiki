@@ -548,31 +548,32 @@ As per above, I cannot locate the '''R-Exercise_BasicSetup''' project.
 
 === Task 19 ===
 
-Create a list like with data for pACYC184 following the structure for the pUC19 example but using only size, marker and ori data:
-
-size: 4245
-marker: Tet, Cam
-ori: p15A
-Confirm that your new list’s structure looks the pUC19 one (minus “accession”, and the “BanI”” element).
-
-Make a new list, call it plasmidDB and assign to it the puc19 list:
-
 ```r
+pUC19 <- list(size=2686, marker="ampicillin", ori="ColE1", accession="L01397", BanI=c(235, 408, 550, 1647) )
+pACYC184 <- list( size=4245, marker="Tet, Cam", ori="p15A" )
+
 plasmidDB <- list()
 plasmidDB[[“pUC19”]] <- pUC19
+plasmidDB[[“pACYC184”]] <- pACYC184
+
+pBR322 <- list( size=4361, marker="Amp, Tet", ori="ColE1" )
+plasmidDB[[“pBR322”]] <- pBR322
+
+plasmidDB[["pACYC184"]]
+## retrieve the entire pACYC184 list
+
+x <- unlist(lapply(plasmidDB, function(x) { return(x$size) }))
+min(x)
+# to get the name too...
+x[x == min(x)]
 ```
 
-Add your pACYC184 list
+==== Self Evaluation ====
 
-Add a third element to plasmidDB, “pBR322” using the pBR322 data:
+```r
+x <- strsplit(plasmidData$Sites, “,”)
+```
 
-size: 4361
-marker: Amp, Tet
-ori: ColE1
-Then: retrieve the entire pACYC184 list
-
-Retrieve all sizes from the list. Use unlist() to flatten the result. Then use min() to find the size of the smallest one. 1
-
-TODO !!!
+Questions....
 
 [[R Basics | Top of page]]
