@@ -8,7 +8,7 @@ __TOC__
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''1 hour'' || ''1 hour''
+| ''1 hour'' || ''3 hours''
 |}
 
 Following [[this material | https://bcb420-2025.github.io/R_basics/]]
