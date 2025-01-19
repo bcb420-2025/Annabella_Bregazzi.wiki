@@ -11,6 +11,4 @@ __TOC__
 | ''1 hour'' || ''1 hour''
 |}
 
-Following [[this material | https://bcb420-2025.github.io/R_basics/]]
-
-=== Task 1 - Install R ===
+=== Question 1 ===
