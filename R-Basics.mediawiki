@@ -158,7 +158,7 @@ text(aaindex$FASG890101$I,
      labels=a(names(aaindex$FASG890101$I)))
 ```
 
-![image](https://github.com/user-attachments/assets/264afe1c-bc55-4806-bea1-5b7334149d03)
+<img src="https://github.com/user-attachments/assets/264afe1c-bc55-4806-bea1-5b7334149d03"/>
 
 ```r
 seqinr::choosebank("swissprot")
@@ -175,7 +175,7 @@ barplot(sort(x$Compo), cex.names = 0.6)
 # plots a barplot of the amino acids statistics
 ```
 
-![image](https://github.com/user-attachments/assets/21e20098-b129-45b3-b608-734c7481b9b0)
+<img src="https://github.com/user-attachments/assets/21e20098-b129-45b3-b608-734c7481b9b0"/>
 
 ```r
 library(seqinr)
