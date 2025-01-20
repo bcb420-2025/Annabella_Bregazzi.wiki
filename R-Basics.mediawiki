@@ -574,6 +574,264 @@ x[x == min(x)]
 x <- strsplit(plasmidData$Sites, “,”)
 ```
 
-Questions....
+Since I do not have <code>plasmidData</code> available from the '''R-Exercise_BasicSetup''' project, I will analyze it without execution.
+
+<code>strsplit(x, split)</code returns a list of the same length as <code>x</code> in which the <code>i</code>-th element contains the vector of splits of <code>x</code>[<code>i</code>].
+
+See <code>paste</code> for the reverse, <code>grep</code> and <code>sub</code> for string search and manipulation, also <code>nchar</code>, <code>substr</code>.
+
+=== Task 20 - Subsetting ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! Symbol !! Operation
+|-
+| [] || Extracts one or more elements
+|-
+| <nowiki>[[]]</nowiki> || Extracts a single element
+|-
+| $ || Extracts a single named element
+|}
+
+Extracting...
+```r
+plasmidData[1,] # extract first row
+plasmidData[c(1, 2),] # extract first and second row
+plasmidData[c(3, 1),] # works in any order
+plasmidData[c(1, 2, 1, 2, 1, 2), ] # for any number of rows
+
+plasmidData[,2] # second column
+plasmidData[, "Name"] # can select rows and columns by name if defined
+plasmidData$Name # equivalent to the line above
+```
+
+Filtering...
+```r
+plasmidData$Name[plasmidData$Ori != "ColE1"] # filter names by ori is not ColE1 (vector of booleans)
+plasmidData$Size > 3000 ## [1] FALSE TRUE TRUE
+plasmidData$Name[plasmidData$Size > 3000] ## [1] "pBR322"   "pACYC184"
+```
+
+Sorting...
+```r
+# order() returns values that are sorted
+order(plasmidData$Size) ## [1] 1 3 2
+plasmidData[order(plasmidData$Size), ] # returns rows sorted by increasing size
+
+# grep() matches substrings in strings and returns a vector of indices
+grep("Tet", plasmidData$Marker) ## [1] 2 3
+plasmidData[grep("Tet", plasmidData$Marker), ] # returns only rows which their Marker contains the substring "Tet"
+plasmidData[grep("Tet", plasmidData$Marker), "Ori"] # returns the column $Ori of these rows matching above
+```
+
+Replacement...
+```r
+( x <- sample(1:10) )
+x[4] <- 99
+( x <- x[order(x)] ) # orders entire x by increasing
+```
+
+=== Task 21 ===
+
+'''R-Exercise_BasicSetup''' project is missing in action!
+
+=== Task 22 - Control Structures ===
+
+```r
+if (<conditional expression evaluates to TRUE>) {
+    <execute this block>
+} else if (<expression evaluates to TRUE>) {
+    <execute this block>
+} else {
+    <execute this block>
+}
+
+ifelse(runif(1) > 0.5, "pickles", "cucumbers") # vectorized !! 
+
+for (i in 1:10) {
+    print(c(i, i^2, i^3))
+}
+
+while (funds > 0 && funds < 100 && nPlays < MAXPLAYS) {
+    # do stuff here
+}
+```
+
+{| class="wikitable" style="margin:auto"
+|-
+! Symbol !! Operation
+|-
+| ! || Not equals
+|- 
+| <nowiki>==</nowiki> || Equals
+|-
+| < || Less than
+|-
+| > || Greater than
+|-
+| <= || Less than or equal to
+|-
+| >= || Greater than or equal to
+|-
+| <nowiki>&</nowiki> || And (vector of results - subsetting!)
+|-
+| <nowiki>|</nowiki> || Or (vector of results - subsetting!)
+|-
+| <nowiki>&&</nowiki> || And (stops at first FALSE - control structures!)
+|-
+| <nowiki>||</nowiki> || Or (control structures!)
+|}
+
+{| class="wikitable" style="margin:auto"
+|-
+! Symbol !! Operation
+|-
+| all || all values in the set are TRUE
+|- 
+| any || exists a value set to TRUE
+|-
+| exists || object exists
+|-
+| is.character|| the object is type character
+|-
+| is.factor|| the object is type factor
+|-
+| is.integer|| the object is type integer
+|-
+| is.null|| the object is null
+|-
+| is.na|| the object is NA
+|-
+| is.nan|| the object is infinite
+|-
+| is.numeric|| the object is type numeric
+|-
+| is.unsorted|| the object is unsorted
+|-
+| is.vector|| the object is type vector
+|}
+
+Execution times are improved by
+* Pre-allocating enough space in variable where you will store result
+* Using vectorized operations
+
+When iterating over a vector, use <code>seq_along()</code> (builds a vector of indices over its argument)
+```r
+v5 <- seq(exp(1), pi, length.out = 5)
+
+for (i in 1:length(v5)) {
+  print(v5[i])
+}
+## [1] 2.718282
+## [1] 2.82411
+## [1] 2.929937
+## [1] 3.035765
+## [1] 3.141593
+
+for (i in seq_along(v5)) {
+  print(v5[i])
+}
+## [1] 2.718282
+## [1] 2.82411
+## [1] 2.929937
+## [1] 3.035765
+## [1] 3.141593
+```
+This is for the case where an empty vector should produce no output as opposed to an erroneous NA or integer(0).
+
+```r
+# Suggest memorizable passwords
+ 
+#define a string of  consonants ...
+con <- "bcdfghjklmnpqrstvwxz"
+# ... and a string of of vowels
+vow <- "aeiouy"
+ 
+for (i in 1:10) {  # ten sample passwords to choose from ...
+    pass = rep("", 14)  # make an empty character vector
+    for (j in 1:7) {    # seven consonant/vowel pairs to be created ...
+        k   <- sample(1:nchar(con), 1)  # pick a random index for consonants ...
+        ch  <- substr(con,k,k)          # ... get the corresponding character ...
+        idx <- (2*j)-1                  # ... compute the position (index) of where to put the consonant ...
+        pass[idx] <- ch                 # ...  and put it in the right spot
+ 
+        # same thing for the vowel, but coded with fewer intermediate assignments
+        # of results to variables
+        k <- sample(1:nchar(vow), 1)
+        pass[(2*j)] <- substr(vow,k,k)
+    }
+    print( paste(pass, collapse="") )  # collapse the vector in to a string and print
+}
+```
+
+=== Task 23 ===
+
+```r
+txt <- as.character(3)
+countdown <- 3
+while (countdown > 0) {
+    countdown <- countdown - 1
+    txt <- c(txt, countdown)
+}
+txt <- c(txt, "LiftOff!")
+txt
+```
+
+=== Functions ===
+
+```r
+sin(x)
+cos(pi) # pi is a predefined constant
+log(x)
+exp(x)
+complex(r=0, i=pi)
+
+=== Task 24 - seq() ===
+
+```r
+seq(-5, 3)
+seq(from=-2, to=2, by=1/3)
+seq(length.out=30, to=100, from=1)
+```
+
+=== Task 25 ===
+
+```r
+countDown <- function(start) {
+    txt <- as.character(start)
+    countdown <- start
+    while (countdown > 0) {
+        countdown <- countdown - 1
+        txt <- c(txt, countdown)
+    }
+    txt <- c(txt, "LiftOff!")
+    return(txt)
+}
+```
+
+=== Task 26 ===
+
+```r
+myLifeDays <- function(birthday, anniversary) {
+  if (missing(birthday)) {
+    print ("Enter your birthday as a string in \"YYYY-MM-DD\" format.")
+    return()
+  } else if (missing(anniversary)) {
+    bd <- strptime(birthday, "%Y-%m-%d") # convert string to time
+    now <- format(Sys.time(), "%Y-%m-%d") # convert "now" to time
+    diff <- round(as.numeric(difftime(now, bd, unit="days")))
+    print(sprintf("This date was %d days ago.", diff))
+  } else {
+    bd <- strptime(birthday, "%Y-%m-%d")
+    andif <- as.difftime(as.numeric(anniversary), units="days")
+    an <- bd + andif
+    anstr <- as.Date(an , format = "%d%m%Y" )
+    print(sprintf("Your %s anniversary is on %s.", anniversary, anstr))
+  }
+}
+
+myLifeDays("1932-09-25")
+myLifeDays("2001-05-29", "10000")
+```
 
 [[R Basics | Top of page]]
