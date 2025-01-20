@@ -834,4 +834,14 @@ myLifeDays("1932-09-25")
 myLifeDays("2001-05-29", "10000")
 ```
 
+=== Task 27 - Plots ===
+
+Lots of plots available [[https://bcb420-2025.github.io/R_basics/r-plots.html#self-evaluation-11]]
+
+=== Task 28 - Coding Style ===
+
+The coding style is stuff I have learnt before and for projects I will revisit this section to reaffirm my understanding.
+
+To overwrite an error in your .Rprofile, simply open the file in your RStudio editor, fix the error, and use <code>source(“.myProfile.R”) </code>.
+
 [[R Basics | Top of page]]
