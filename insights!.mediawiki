@@ -1,5 +1,11 @@
 __TOC__
 
+=== Real Quiz ===
+
+The quiz went great! I am very happy with it :)
+
+'''Dated:''' ''Tuesday, January 21st, 2025''
+
 === R Basics ===
 
 Although the R Basics preparatory work is useful and comprehensive, I find it difficult to determine which components are outdated versus which are expected as part of the preparatory work. Maybe not all the tasks need to be completed, but I will try my best to complete them and document where I struggle to do so.
