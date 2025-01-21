@@ -11,11 +11,12 @@ __TOC__
 | ''1 hour'' || ''1 hour''
 |}
 
+Following [[https://bcb420-2025.github.io/Bioinfo_Basics/ || this material]].
+
 === Task 1 ===
 
-{| class="wikitable" style="margin:auto"
-|-
-| There are some interesting features || I look forward to using
-|}
+[[https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf || Bioinformatics Abstractions]]
+
+
 
 [[Bioinfo Basics | Top of page]]
