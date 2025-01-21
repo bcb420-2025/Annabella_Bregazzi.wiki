@@ -153,8 +153,85 @@ Searching with
 ```r
 Mbp1[protein name] AND “Saccharomyces cerevisiae”[organism]
 ```
-gives us a more specific search!
+gives us a more [[specific search | https://www.ncbi.nlm.nih.gov/search/all/?term=Mbp1[protein%20name]%20AND%20%E2%80%9CSaccharomyces%20cerevisiae%E2%80%9D[organism] ]]!
 
-To be continued...
+In this search, clicking on ''Proteins'' displays 3 proteins matching our query, as opposed to the prior search's 4328.
+
+* The RefSeq entry is preferred for sequences. RefSeq is curated for non-redundancy which solves a number of archival problems.
+* The SwissProt entry is a cross-reference to UniProt--the huge protein sequence database maintained by the EBI (European Bioinformatics Institute)--which is NCBI's European counterpart. SwissProt entries have the highest annotation standard overall and are expertly curated.
+
+Note that suffixes of sequence identifiers are version numbers. When searching, you should always omit the version number so you may access the most current version.
+
+=== Task 9 - NCBI Details ===
+
+Using the advanced search above, after navigating to the [[Identical Proteins | https://www.ncbi.nlm.nih.gov/ipg/QHB07425.1]] section, and the [[Protein Record | https://www.ncbi.nlm.nih.gov/protein/6320147]] section,
+
+{| class="wikitable" style="margin:auto"
+|+ Mbp1 Search Results
+| RefSeqID || NP_010227
+|-
+| UniProt ID || P39678
+|-
+| [[Analyze this Sequence | https://www.ncbi.nlm.nih.gov/Structure/cdd/wrpsb.cgi?INPUT_TYPE=live&SEQUENCE=NP_010227.1]] || ANKYR (Ankyrin Repeat) Domain (signal transduction), KilA-N Domain (N-terminal binding domain)
+|-
+| [[Protein 3D Structure | https://www.ncbi.nlm.nih.gov/structure?Db=structure&DbFrom=protein&Cmd=Link&LinkName=protein_structure&LinkReadableName=Structure&IdsFromResult=6320147]] || 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/5d214b88-dadf-4af0-8017-2c102c513b01" />
+|-
+| [[Pathways | https://www.ncbi.nlm.nih.gov/biosystems/958?Sel=geneid:851503]] || The BioSystems link leads to a 404, however I can deduce it enables DNA-binding transcription activator activity, RNA polymerase II-specific. Involved in G1/S transition of mitotic cell cycle and positive regulation of transcription by RNA polymerase II. Acts upstream of or within maintenance of translational fidelity. Located in the nucleus. Part of MBF transcription complex. 
+|-
+| [[Related Information | https://www.ncbi.nlm.nih.gov/gene/851503/]] || [[Orthologs | https://www.orthodb.org/?ncbi=851503]] can be found, as well as [[Gene Ontology | https://www.ncbi.nlm.nih.gov/gene/851503/#gene-ontology]], but homologs are more difficult to navigate
+|}
+
+=== Task 10 - PubMed ===
+
+The [[PubMed NP_010227-related links | https://pubmed.ncbi.nlm.nih.gov/?from_uid=6320147&linkname=protein_pubmed]] is a page of 3 articles related to this entry.
+
+Using the [[PubMed weighted algorithm link | https://pubmed.ncbi.nlm.nih.gov/?from_uid=6320147&linkname=protein_pubmed_weighted]] retrieves no results for Mbp1-related literature...
+
+PubMed uses multiple tools to aid in searches,
+* Best Match sort order : a machine learning algorithm to place most relevant citations near the top of the results
+* An autocomplete feature : displays suggestions as you type your search terms
+* A spell checking feature
+* A citation sensor : displays suggested results for searches including characteristics of citations (ie. author names, journal titles, publication dates, article titles, ...)
+
+Important features of PubMed in the [[User Guide | https://www.ncbi.nlm.nih.gov/books/NBK3827/]] include:
+* Boolean Operators
+** Including parenthesis, can use operators to relate search terms to each other
+*** ie. <code>AND</code>, <code>OR</code>, <code>NOT</code>
+* <nowiki>[tags]</nowiki>
+** [dp] : Date of Publication (both print and electronic dates)
+*** ie. <code>cancer AND 2020/06/01</code>[<code>dp</code>]
+** [au] : Author (includes collaborators)
+*** ie. <code>julia s wong</code>[<code>au</code>], <code>wong julia s</code>[<code>au</code>]
+** [ti] : Title (words and numbers included - multiple fields requires multiple tags)
+*** ie. <code>covid-19</code>[<code>ti</code>] <code>vaccine</code>[<code>ti</code>] <code>children</code>[<code>ti</code>]
+** [ta] : Journal (limits search to journal only)
+*** ie. <code>gene therapy</code>[<code>ta</code>],<code>scanning</code>[<code>ta</code>]
+* [pt] : Publication Type (restricting searches to only citations with the Systematic Review Publication Type)
+** ie. <code>systematic review</code>[<code>pt</code>]
+* History to combine searches
+*# Click ''Advanced'' to the Advanced Search Page
+*# In the ''History'' table, click the More Actions ''...'' icon next to your query
+*# ''Add query'' to copy the query to the Query box
+*# Edit your query in the Query box
+*# Click ''Search'', or ''Add to History''
+* Note that search numbers may be used in place of the search string itself
+** ie. <code>#1 OR #2</code>
+* Citations in the Clipboard are represented by the search number #0. 
+** ie. To limit citations you have collected in the clipboard to English language citations, search <code>#0 AND english</code>[<code>la</code>]
+
+To find the publications from anywhere in PubMed with Mbp1 in the title, the command 
+```r
+Mbp1[ti] taylor[au] OR deleeuw[au]
+```
+can be searched to retrieve [[Taylor et al. (2000) | https://pubmed.ncbi.nlm.nih.gov/10747782/]] and [[Deleeuw et al. (2008) | https://pubmed.ncbi.nlm.nih.gov/18491920/]].
+
+=== Task 11 - Original Information & Annotation Transfer ===
+
+I have already explored the links that go out from [[this page | https://www.ncbi.nlm.nih.gov/protein/6320147]]. If I feel unfamiliar, I will come back to explore again.
+
+=== Task 12 ===
+
+The remainder of the preparatory material is not on the quiz, so will be completed at a later date...
 
 [[Bioinfo Basics | Top of page]]
