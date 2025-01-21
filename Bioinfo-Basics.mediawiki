@@ -11,12 +11,88 @@ __TOC__
 | ''1 hour'' || ''1 hour''
 |}
 
-Following [[https://bcb420-2025.github.io/Bioinfo_Basics/ || this material]].
+Following [[this material | https://bcb420-2025.github.io/Bioinfo_Basics/]]
 
-=== Task 1 ===
+=== Task 1 - Abstractions ===
 
-[[https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf || Bioinformatics Abstractions]]
+See [[Bioinformatics Abstractions | https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf]] ...
 
+An '''ontology''' is 
+* a set of terms (from a ''controlled vocabulary''), plus
+* a set of ''relationships'' between them.
 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/6bfd16de-c686-47d5-ad19-4bba863015ea" />
+
+Ontologies often represent knowledge bases; they define the ''semantics'' of the domain under analysis. This makes ontologies useful for ''exchanging data'' between different databases; mapping the "meaning" of a term where its structure cannot be mapped.
+
+For the situation of designing an abstraction to store information about transcription factors (which stimulate or repress expression of other transcription factors, which in turn act on expression of more proteins, and additionally catalyze post-translational modifications which further regulate), a '''gene regulatory network''' is common.
+
+A ''gene regulatory network'' is a graph in which nodes are gene labels and edges define relationships (either activating or repressing).
+
+=== Task 2 - Storing Data ===
+
+R can keep data in complex data frames
+```r
+# Data for the Mbp1 protein
+proteins <- data.frame(
+    name     = "Mbp1",
+    refSeq   = "NP_010227",
+    uniProt  = "P39678",
+    species  = "Saccharomyces cerevisiae",
+    taxId    = "4392",
+    sequence = paste(
+                    "MSNQIYSARYSGVDVYEFIHSTGSIMKRKKDDWVNATHILKAANFAKAKR",
+                    "TRILEKEVLKETHEKVQGGFGKYQGTWVPLNIAKQLAEKFSVYDQLKPLF",
+                    "DFTQTDGSASPPPAPKHHHASKVDRKKAIRSASTSAIMETKRNNKKAEEN",
+                    "QFQSSKILGNPTAAPRKRGRPVGSTRGSRRKLGVNLQRSQSDMGFPRPAI",
+                    "PNSSISTTQLPSIRSTMGPQSPTLGILEEERHDSRQQQPQQNNSAQFKEI",
+                    "DLEDGLSSDVEPSQQLQQVFNQNTGFVPQQQSSLIQTQQTESMATSVSSS",
+                    "PSLPTSPGDFADSNPFEERFPGGGTSPIISMIPRYPVTSRPQTSDINDKV",
+                    "NKYLSKLVDYFISNEMKSNKSLPQVLLHPPPHSAPYIDAPIDPELHTAFH",
+                    "WACSMGNLPIAEALYEAGTSIRSTNSQGQTPLMRSSLFHNSYTRRTFPRI",
+                    "FQLLHETVFDIDSQSQTVIHHIVKRKSTTPSAVYYLDVVLSKIKDFSPQY",
+                    "RIELLLNTQDKNGDTALHIASKNGDVVFFNTLVKMGALTTISNKEGLTAN",
+                    "EIMNQQYEQMMIQNGTNQHVNSSNTDLNIHVNTNNIETKNDVNSMVIMSP",
+                    "VSPSDYITYPSQIATNISRNIPNVVNSMKQMASIYNDLHEQHDNEIKSLQ",
+                    "KTLKSISKTKIQVSLKTLEVLKESSKDENGEAQTNDDFEILSRLQEQNTK",
+                    "KLRKRLIRYKRLIKQKLEYRQTVLLNKLIEDETQATTNNTVEKDNNTLER",
+                    "LELAQELTMLQLQRKNKLSSLVKKFEDNAKIHKYRRIIREGTEMNIEEVD",
+                    "SSLDVILQTLIANNNKNKGAEQIITISNANSHA",
+                    sep=""),
+    seqLen   = 833,
+    KilAN    = "21-93",
+    Ankyrin  = "369-455, 505-549",
+    stringsAsFactors = FALSE)
+```
+How many proteins?
+```r
+nrow(proteins)
+```
+What are their names?
+```r
+proteins[,"name"]
+```
+How many do not have an Ankyrin domain?
+```r
+sum(proteins[,"Ankyrin"] == "")
+```
+Save it to file
+```r
+save(proteins, file="proteinData.Rda")
+```
+Load it from file
+```r
+load("proteinData.Rda")
+```
+
+R can also connect us to a "real" database (mySQL, MariaDB, PostgreSQL, MongoDB, Neo4j, ...).
+
+=== Task 3 - TODO ===
+
+Follow instructions for [[this project | https://github.com/hyginn/ABC-units/blob/master/RPR-Introduction.R]] ...
+
+=== Task 4 - Bioinformatics Databases ===
+
+TODO...
 
 [[Bioinfo Basics | Top of page]]
