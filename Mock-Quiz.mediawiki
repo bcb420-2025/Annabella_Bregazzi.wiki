@@ -11,4 +11,140 @@ __TOC__
 | ''1 hour'' || ''1 hour''
 |}
 
-=== Question 1 ===
+It is important to note for the real quiz, I can use a Docker instance of RStudio - all I have to do is submit the <code>.rhistory</code> using <code>savehistory()</code> at the end of the quiz.
+
+=== Data Frames ===
+
+Given data frame <code>myIDs</code>,
+
+Return all gene names from myIDs for which both UniProt ID and RefSeq ID are available.
+```r
+myIDs$name[which(!is.na(myIDs$uID) & !is.na(myIDs$refID))]
+```
+Return all gene names which have expression greater than 20 in at least one condition.
+```r
+myIDs$name[which(myIDs$ctrl > 20 | myIDs$stim > 20)]
+```
+Add a column of expression changes as fold changes (ie. log-ratio) values to myIDs.
+```r
+myIDs$log_ratio <- log2(myIDs$stim / myIDs$ctrl)
+```
+Return all gene names from myIDs that begin with a number.
+```r
+myIDs$name[grep(myIDs$name, pattern="^[0-9]")]
+```
+
+=== Installing Packages ===
+
+After running <code>install.packages("stringr")</code> to use the <code>str_pad</code> function, you must either
+```r
+library("stringr")
+str_pad("DIVMTQSPSS", 15)
+# OR
+stringr::str_pad("DIVMTQSPSS", 15)
+```
+
+=== Vector of Characters ===
+
+To split a vector of characters, <code>seq</code>, 
+```r
+unlist(strsplit(seq, split=" "))
+```
+
+<code>strsplit</code> can operate on single values, or vectors, so it always returns a list; hence why it needs <code>unlist()</code>.
+
+=== Data Frames - Rbind ===
+
+Given data frame <code>tf</code>,
+
+Return all names of proteins shorter than 2000 residues.
+```r
+tf$name[which(tf$seqLen < 2000)]
+```
+Retrieve all distinct species in <code>tf</code>.
+```r
+unique(tf$species)
+```
+Return the number of proteins longer than "Hoxa5".
+```r
+length(which(tf$seqLen > tf$seqLen[which(tf$name == "Hoxa5")]))
+```
+
+=== Ranges ===
+
+Given <code>x <- 6:1</code>, the following produce...
+
+{| class="wikitable" style="margin:auto"
+|-
+| mean(x) || 3.5
+|-
+| mean(x[]) || 3.5
+|-
+| mean(x[c(-1,6)]) || 3.5
+|-
+| mean(x[c(2,2,5,5)]) || 3.5
+|-
+| sum(x)/length(x) || 3.5
+|-
+| mean(x[1:6]) || 3.5
+|-
+| mean(6:1) || 3.5
+|-
+| mean(x[c(TRUE, FALSE, FALSE, FALSE, FALSE, TRUE)]) || 3.5
+|-
+| mean(x[x==3]) + 1/2 || 3.5
+|-
+| mean(x[x > 2]) - 1 || 3.5
+|}
+
+=== Substituting Strings ===
+
+The following code
+```r
+mySeq <- "ABC_12"
+mySeq <- gsub("[^a-zA-Z]", "", mySeq)
+```
+produces <code>ABC</code>.
+
+This is because the regular expression "[^a-zA-Z]" includes
+* ^ : NOT
+* a-zA-Z : any character
+So gsub substitutes anything that is not a character with "" : nothing!
+
+=== Abstractions ===
+
+An abstraction for protein-protein interactions would be a network. Nodes of the network are proteins, and edges between them represent interactions between the corresponding proteins.
+
+=== Matrices ===
+
+Given
+```r
+x <- matrix(c(0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89), byrow=FALSE, ncol=3, 4)
+```
+the following produce...
+
+{| class="wikitable" style="margin:auto"
+|-
+| x[nrow(x), ncol(x)] || 89 || Last row, last column
+|-
+| x[as.integer(TRUE), TRUE] || 0 3 21 || Every column in the first row
+|-
+| x[1, 2] || 3 || First row, second column
+|-
+| x[ , 2] || 3 5 8 13 || All rows in second column
+|-
+| x[ncol(x), nrow(x)] || Error : subscript out of bounds || Subscript out of bounds
+|}
+
+Note that matrices are only '''one''' type of value (so in this case, every value is numeric).
+
+These answers are due to <code>byrow=FALSE</code> implying our matrix is built by columns with <code>ncol = 3, nrow = 4</code>, so the matrix is produced like this...
+```r
+0  3  21
+1  5  34
+1  8  55
+2  13 89
+```
+
+By excluding the parameter <code>byrow</code>, the previous answer would not be different since the default for generating matrices is <code>byrow=FALSE</code>, however it is better to specify the parameter since if <code>byrow=TRUE</code>, it would change the values above.
+ 
