@@ -141,6 +141,8 @@ The [[Entrez help page | https://www.ncbi.nlm.nih.gov/books/NBK3837/]] describes
 ** Search page includes filters on left-hand side
 ** Database-specific (in part - may exclude some databases)
 
+Important skills to know:
+
 * Searching by keyword
 * Searching by gene or protein name
 * Restricting search to a particular organism
