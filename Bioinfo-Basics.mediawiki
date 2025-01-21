@@ -87,9 +87,9 @@ load("proteinData.Rda")
 
 R can also connect us to a "real" database (mySQL, MariaDB, PostgreSQL, MongoDB, Neo4j, ...).
 
-=== Task 3 - TODO ===
+=== Task 3 ===
 
-Follow instructions for [[this project | https://github.com/hyginn/ABC-units/blob/master/RPR-Introduction.R]] ...
+Followed instructions for [[this project | https://github.com/hyginn/ABC-units/blob/master/RPR-Introduction.R]] ...
 
 === Task 4 - Bioinformatics Databases ===
 
