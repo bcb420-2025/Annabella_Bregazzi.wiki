@@ -4,6 +4,9 @@ __TOC__
 
 == Mock Quiz Debrief ==
 
+;Objective
+: To review the mock quiz in preparation for the real one.
+
 {| class="wikitable" style="margin:auto"
 |-
 | '''Estimated Time''' || '''Actual Time'''
@@ -148,3 +151,10 @@ These answers are due to <code>byrow=FALSE</code> implying our matrix is built b
 
 By excluding the parameter <code>byrow</code>, the previous answer would not be different since the default for generating matrices is <code>byrow=FALSE</code>, however it is better to specify the parameter since if <code>byrow=TRUE</code>, it would change the values above.
  
+== Conclusion ==
+
+I was not prepared for the mock quiz, but I wasn't really trying to be. I didn't know what to expect. The material is useful, but I do not really like the Quercus format.
+
+== Outlook ==
+
+I feel much better going into the real quiz after completing the prep R material and reviewing the mock quiz solutions. 
