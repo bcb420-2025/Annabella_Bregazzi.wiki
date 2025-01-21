@@ -131,9 +131,9 @@ The [[Entrez help page | https://www.ncbi.nlm.nih.gov/books/NBK3837/]] describes
 
 * Boolean Operators
 ** Including parenthesis, can use operators to relate search terms to each other
-*** ie. <code>AND</code, <code>OR</code, <code>NOT</code
+*** ie. <code>AND</code>, <code>OR</code>, <code>NOT</code>
 * Wild Cards
-** Ending of the term is replaced by "*" to represent any character.
+** Ending of the term is replaced by <code>*</code> to represent any character.
 *** ie. NC_0000*[Accession]
 * Limits
 ** Limited to 500 items per Entrez clipboard
