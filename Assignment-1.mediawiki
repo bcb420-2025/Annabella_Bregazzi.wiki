@@ -1,4 +1,4 @@
-Entry 6 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/basic_notebook.Rmd ]]
+Entry 6 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/basic_notebook.Rmd ]]
 
 __TOC__
 
@@ -49,7 +49,7 @@ __TOC__
 ;Loading the dataset
 : First, I ran my Docker image as per [[Docker]].
 
-: Then, from <code>projects/</code>, I opened my [[ RNotebook | https://github.com/bcb420-2025/basic_notebook.Rmd ]] and ran the following code...
+: Then, from <code>projects/</code>, I opened my [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/basic_notebook.Rmd ]] and ran the following code...
 
 ```r
 geo2r code here !!!
