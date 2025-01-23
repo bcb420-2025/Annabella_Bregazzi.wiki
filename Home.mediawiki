@@ -33,5 +33,5 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 |-
 | 5. || [[Mock Quiz | Mock Quiz Debrief and Takeaways]] || ''Monday, January 20<sup>th</sup>, 2025''
 |-
-| 6. || [[Assignment 1 | Assignment 1: Dataset selection and initial processing]] || ''Wednesday, January 22<sup>nd</sup>, 2025''
+| 6. || [[Assignment 1 | Assignment 1: Initial dataset processing]] || ''Wednesday, January 22<sup>nd</sup>, 2025''
 |}
