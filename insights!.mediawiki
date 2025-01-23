@@ -1,5 +1,11 @@
 __TOC__
 
+=== A1 Initial Thoughts ===
+
+I am finding assignment 1 to be interesting, although I am not sure about how to actually calculate statistical information from the data. I wish I had more support on this part of the assignment.
+
+'''Dated:''' ''Thursday, January 23rd, 2025''
+
 === Real Quiz ===
 
 The quiz went great! I am very happy with it :)
