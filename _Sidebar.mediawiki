@@ -5,5 +5,5 @@
 *# [[R Basics]]
 *# [[Bioinfo Basics]]
 *# [[Mock Quiz]]
-*# [[A1]]
+*# [[A1 | Assignment 1]]
 * [[insights!]]
