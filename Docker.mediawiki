@@ -2,7 +2,7 @@ Entry 2 of [[Home#Journal | Journal]]
 
 __TOC__
 
-= Using Docker =
+== Using Docker ==
 
 ;Objective
 : To update/install Docker, add additional libraries, create a container, and create a 5 by 10 matrix of random integers to compute the fold change of each gene as described by the assignment.
