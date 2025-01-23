@@ -31,9 +31,9 @@ __TOC__
 ;Browsing for interesting topics
 : I visited [[ Gene Expression Omnibus (GEO) | https://www.ncbi.nlm.nih.gov/sites/GDSbrowser/ ]] to look for my dataset and considered topics of interest to me. I want to work for a company I found looking into early detection for ovarian cancer, but I know this was already showcased by Prof. Isserlin, so I decided to consider other datasets.
 
-A close family friend of mine who has cared for me and my parents when I was little recently got diagnosed with breast cancer. They were able to detect it very early via some form of artificial intelligence whereby the physician in charge said they would have missed it if not for the AI-assistance.
+: A close family friend of mine who has cared for me and my parents when I was little recently got diagnosed with breast cancer. They were able to detect it very early via some form of artificial intelligence whereby the physician in charge said they would have missed it if not for the AI-assistance.
 
-I found a [[ dataset | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268662 ]] that meets the above requirements, with the following characteristics:
+: I found a [[ dataset | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268662 ]] (accession GSE268662) that meets the above requirements, with the following characteristics:
 * Is RNASeq data
 * Available via GEO2R
 * Published in August 2024
@@ -44,9 +44,7 @@ I found a [[ dataset | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268
 * Profiled by high throughput sequencing (Illumina NovaSeq 6000) 
 * Is homo sapiens single cells from breast tissue
 
-It has accession GSE268662.
-
-Given this topic is close to my heart, I have selected it to move forwards to the next step of initial processing.
+: Given this topic is close to my heart, I have selected it to move forwards to the next step of initial processing.
 
 ;Initial processing
 : ...
