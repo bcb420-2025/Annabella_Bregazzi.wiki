@@ -2,7 +2,7 @@ Entry 4 of [[Home#Journal | Journal]]
 
 __TOC__
 
-== Bioinfo Basics ==
+= Bioinfo Basics =
 
 {| class="wikitable" style="margin:auto"
 |-
@@ -13,7 +13,7 @@ __TOC__
 
 Following [[this material | https://bcb420-2025.github.io/Bioinfo_Basics/]]
 
-=== Task 1 - Abstractions ===
+== Task 1 - Abstractions ==
 
 See [[Bioinformatics Abstractions | https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Abstractions.pdf]] ...
 
@@ -29,7 +29,7 @@ For the situation of designing an abstraction to store information about transcr
 
 A ''gene regulatory network'' is a graph in which nodes are gene labels and edges define relationships (either activating or repressing).
 
-=== Task 2 - Storing Data ===
+== Task 2 - Storing Data ==
 
 R can keep data in complex data frames
 ```r
@@ -87,11 +87,11 @@ load("proteinData.Rda")
 
 R can also connect us to a "real" database (mySQL, MariaDB, PostgreSQL, MongoDB, Neo4j, ...).
 
-=== Task 3 ===
+== Task 3 ==
 
 Followed instructions for [[this project | https://github.com/hyginn/ABC-units/blob/master/RPR-Introduction.R]] ...
 
-=== Task 4 - Bioinformatics Databases ===
+== Task 4 - Bioinformatics Databases ==
 
 See [[Bioinformatics Databases | https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf]] ...
 
@@ -113,11 +113,11 @@ See [[Bioinformatics Databases | https://bcb420-2025.github.io/Bioinfo_Basics/bo
 
 NAR publishes a special [[database issue | https://academic.oup.com/nar/issue/53/D1]] every year. Some mentions are Pfam, GutMetaNet, ...
 
-=== Task 5 - NCBI ===
+== Task 5 - NCBI ==
 
 The [[introductory article | https://pubmed.ncbi.nlm.nih.gov/31602479/]] states the purpose of NCBI in providing a large suite of online resources for biological information and data, like GenBank and PubMed, including search and retrieval tools.
 
-=== Task 6 - Basic Search ===
+== Task 6 - Basic Search ==
 
 NCBI : National Center for Biotechnology Information
 NLM : National Library of Medicine
@@ -125,7 +125,7 @@ NIH : National Institutes of Health
 
 The [[search | https://www.ncbi.nlm.nih.gov/protein/?term=mbp1]] provides protein hits for MBP1 including links to PubMed, BioProjects, Taxonomies, Nucleotides, FASTAs, Graphics, and a variety of search filters, ...
 
-=== Task 7 - Advanced Search ===
+== Task 7 - Advanced Search ==
 
 The [[Entrez help page | https://www.ncbi.nlm.nih.gov/books/NBK3837/]] describes Entrez as the text search and retrieval system for NCBI including DNA and protein sequence, structure, gene, genome, genetic variation, and gene expression across numerous domains (see link).
 
@@ -147,7 +147,7 @@ Important skills to know:
 * Searching by gene or protein name
 * Restricting search to a particular organism
 
-=== Task 8 - Protein Sequence ===
+== Task 8 - Protein Sequence ==
 
 Searching with 
 ```r
@@ -162,7 +162,7 @@ In this search, clicking on ''Proteins'' displays 3 proteins matching our query,
 
 Note that suffixes of sequence identifiers are version numbers. When searching, you should always omit the version number so you may access the most current version.
 
-=== Task 9 - NCBI Details ===
+== Task 9 - NCBI Details ==
 
 Using the advanced search above, after navigating to the [[Identical Proteins | https://www.ncbi.nlm.nih.gov/ipg/QHB07425.1]] section, and the [[Protein Record | https://www.ncbi.nlm.nih.gov/protein/6320147]] section,
 
@@ -182,7 +182,7 @@ Using the advanced search above, after navigating to the [[Identical Proteins | 
 | [[Related Information | https://www.ncbi.nlm.nih.gov/gene/851503/]] || [[Orthologs | https://www.orthodb.org/?ncbi=851503]] can be found, as well as [[Gene Ontology | https://www.ncbi.nlm.nih.gov/gene/851503/#gene-ontology]], but homologs are more difficult to navigate
 |}
 
-=== Task 10 - PubMed ===
+== Task 10 - PubMed ==
 
 The [[PubMed NP_010227-related links | https://pubmed.ncbi.nlm.nih.gov/?from_uid=6320147&linkname=protein_pubmed]] is a page of 3 articles related to this entry.
 
@@ -226,11 +226,11 @@ Mbp1[ti] taylor[au] OR deleeuw[au]
 ```
 can be searched to retrieve [[Taylor et al. (2000) | https://pubmed.ncbi.nlm.nih.gov/10747782/]] and [[Deleeuw et al. (2008) | https://pubmed.ncbi.nlm.nih.gov/18491920/]].
 
-=== Task 11 - Original Information & Annotation Transfer ===
+== Task 11 - Original Information & Annotation Transfer ==
 
 I have already explored the links that go out from [[this page | https://www.ncbi.nlm.nih.gov/protein/6320147]]. If I feel unfamiliar, I will come back to explore again.
 
-=== Task 12 ===
+== Task 12 ==
 
 The remainder of the preparatory material is not on the quiz, so will be completed at a later date...
 
