@@ -32,4 +32,6 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 | 4. || [[Bioinfo Basics | Bioinformatics Basics]] || ''Sunday, January 19<sup>th</sup>, 2025''
 |-
 | 5. || [[Mock Quiz | Mock Quiz Debrief and Takeaways]] || ''Monday, January 20<sup>th</sup>, 2025''
+|-
+| 6. || [[A1 | Assignment 1: Dataset selection and initial processing]] || ''Wednesday, January 22<sup>nd</sup>, 2025''
 |}
