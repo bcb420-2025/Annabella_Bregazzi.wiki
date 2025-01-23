@@ -1,1 +1,64 @@
-== Dataset selection and initial processing ==
+Entry 6 of [[Home#Journal | Journal]]
+
+__TOC__
+
+= Dataset selection and initial processing =
+
+;Objective
+: To select a qualifying dataset of interest to me, and to complete the initial processing as outlined for assignment 1.
+
+{| class="wikitable" style="margin:auto"
+|-
+| '''Estimated Time''' || '''Actual Time'''
+|-
+| ''3 hours'' || ''X hours''
+|}
+
+== Progress ==
+
+;Step 1
+: First task
+
+;Step 2
+: More stuff here...
+
+: $ <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
+
+;Running the image
+: In my designated directory, I ran
+
+: $ <code>docker run -e PASSWORD=Password123 -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2025-arm64</code>
+
+{| class="wikitable" style="margin:auto"
+|-
+| '''Username''' || ''rstudio''
+|-
+| '''Password''' || ''Password123''
+|}
+
+;Creating a basic RNotebook
+: Using the RStudio interface, I created a new RNotebook and started generating a toy matrix of random integers using <code>sample()</code> of numbers from 1 to 100 with replacement.
+
+```r
+toy_matrix <- matrix(sample(1:100, 50, replace=TRUE), nrow=5, ncol=10)
+
+colnames(toy_matrix) = c("cond1", "cond2", "cond3", "cond4", "cond5", "ctrl1", "ctrl2", "ctrl3", "ctrl4", "ctrl5")
+rownames(toy_matrix) = c("gene1", "gene2", "gene3", "gene4", "gene5")
+
+condavg <- rowMeans(toy_matrix[,c("cond1", "cond2", "cond3", "cond4", "cond5")])
+ctrlavg <- rowMeans(toy_matrix[,c("ctrl1", "ctrl2", "ctrl3", "ctrl4", "ctrl5")])
+
+fc <- condavg / ctrlavg
+fc
+```
+
+
+== Conclusion ==
+
+
+
+== Outlook ==
+
+
+
+[[Assignment 1 | Top of page]]
