@@ -2,7 +2,7 @@ Entry 1 of [[Home#Journal | Journal]]
 
 __TOC__
 
-== Preparatory Tasks ==
+= Preparatory Tasks =
 
 {| class="wikitable" style="margin:auto"
 |-
@@ -11,7 +11,7 @@ __TOC__
 | ''3 hours'' || ''6 hours''
 |}
 
-=== Task 1 ===
+== Task 1 ==
 
 This task describes '''familiarizing''' myself with the wiki editing and interface. Although the ''beginning'' of my page, I still enjoy playing around with the <code>syntax</code>.
 
@@ -30,7 +30,7 @@ I really wish <u>signatures were a part of MediaWiki</u>.
 
 Footnotes/citations are pretty nice though<ref>Hello from up there!</ref>. Although the links do not work and I am having trouble debugging this.
 
-=== Task 2 ===
+== Task 2 ==
 
 Also, see [[Home]]
 
@@ -47,13 +47,13 @@ Also, see [[Home]]
 | However, I have begun my [[Home#Journal | Journal]] with this being my first entry, and my [[insights!]] page.
 |}
 
-=== Task 3 ===
+== Task 3 ==
 
 See [[insights!]]
 
 I will have to remember to write about 2 insights per week.
 
-=== Task 4 ===
+== Task 4 ==
 
 Some plagiarism readings...
 
@@ -74,15 +74,15 @@ Here I will demonstrate some examples of proper citation.
 * <code>A piece of code found in a StackOverflow article</code><ref>Author, A. A. (Month, Year). StackOverFlow Article Name. Retrieved from https://stackoverflow.com/help/licensing on Month Day, Year.</ref>
 * Some contents from a classmate's journal.<ref>Student, A. A. (Month, Year). Wiki Name. Page. https://github.com/bcb420-2025/Example_Student/wiki.</ref>
 
-=== Task 5 ===
+== Task 5 ==
 
 I just backed up my Mac to my hard drive using Time Machine. I do have my work existing on iCloud Drive so I am not as concerned about losing my local work since the important stuff will always be available in the cloud.
 
-=== Task 6 ===
+== Task 6 ==
 
 After reading articles, having backed up everything to my hard drive and important files to iCloud Drive, I believe I am comfortable with the current back-up system I have implemented.
 
-=== Task 7 ===
+== Task 7 ==
 
 I read the links and believe most of it to be given. However, I will save the links for later on if I need them.
 {| class="wikitable" style="margin:auto"
@@ -92,7 +92,7 @@ I read the links and believe most of it to be given. However, I will save the li
 | [[How to create an example | https://stackoverflow.com/help/minimal-reproducible-example]]
 |}
 
-=== Task 8 ===
+== Task 8 ==
 
 {| class="wikitable" style="margin:auto"
 |+ Introductory notes
@@ -101,7 +101,7 @@ I read the links and believe most of it to be given. However, I will save the li
 | [[Information sources for bioinformatics| https://bcb420-2025.github.io/General_course_prep/boris_docs/BIN-Info_sources.pdf]]
 |}
 
-=== Task 9 ===
+== Task 9 ==
 
 I visited the [[Nucleic Acids Research (NAR) Journal | https://academic.oup.com/nar]].
 
@@ -109,7 +109,7 @@ The latest issue is '''Volume 53, Issue D1''', ''6 January 2025''.
 
 Upon browsing around, the biosynthesis and biocomputation topics under Synthetic Biology and Bioengineering pique my interest, so I will have to take a closer look at these.
 
-=== Task 10 ===
+== Task 10 ==
 
 {| class="wikitable" style="margin:auto"
 |+ Bioinformatics Forums
@@ -132,6 +132,6 @@ I love forums, they have helped me more times than I can count.
 
 [[Prep | Top of page]]
 
-== References ==
+= References =
 
 <references/>
