@@ -46,8 +46,8 @@ __TOC__
 
 : Given this topic is close to my heart, I have selected it to move forwards to the next step of initial processing.
 
-;Initial processing
-: ...
+;Loading the dataset
+: In my [[ RNotebook | https://github.com/bcb420-2025/RNotebook.R ]]
 
 ```r
 toy_matrix <- matrix(sample(1:100, 50, replace=TRUE), nrow=5, ncol=10)
