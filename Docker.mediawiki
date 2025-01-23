@@ -1,4 +1,4 @@
-Entry 2 of [[Home#Journal | Journal]]
+Entry 2 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/basic_notebook.Rmd ]]
 
 __TOC__
 
