@@ -16,16 +16,19 @@ __TOC__
 
 == Progress ==
 
-;Step 1
-: First task
+;Familiarizing myself with the assignment
+: The first step is selecting a dataset that meets all required expectations:
+* Must be RNASeq data
+* Must be available via computational retrieval
+* Should be collected within the last 10 years
+* Needs an associated publication
+* Has at least 2 classes / conditions
+* Maps to unique human gene identifiers
+* Has sufficient coverage
+* Profiled by high throughput sequencing
 
-;Step 2
-: More stuff here...
-
-: $ <code>docker pull risserlin/bcb420-base-image:winter2025-arm64</code>
-
-;Running the image
-: In my designated directory, I ran
+;Browsing for interesting topics
+: I visited [[ Gene Expression Omnibus (GEO) | https://www.ncbi.nlm.nih.gov/sites/GDSbrowser/ ]]
 
 : $ <code>docker run -e PASSWORD=Password123 -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2025-arm64</code>
 
