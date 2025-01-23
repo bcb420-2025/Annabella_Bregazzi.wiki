@@ -77,11 +77,29 @@ RUN R -e 'BiocManager::install("GEOquery")'
 ```
 
 I then ran the following updated commands:
-```
+```sh
 docker build -t bcb420-image .
-docker run -v "$(pwd)":/home/rstudio/projects -p 8787:8787 -e PASSWORD=Password123 bcb420-image
+```
+```sh
+docker run -e PASSWORD=Password123 -v "$(pwd)":/home/rstudio/projects -p 8787:8787 bcb420-image
 ```
 
+This ran an image correctly. I realized re-installing <code>GEOquery</code> now was unnecessary, so upon running
+```r
+library(GEOquery)
+```
+
+I found I had successfully accessed this package. After browsing the <code>GEOquery</code> vignettes, I ran the following commands to download my dataset.
+
+```r
+gse <- getGEO("GSE268662",GSEMatrix=FALSE)
+gse_mat <- getGEO("GSE268662",GSEMatrix=TRUE)
+```
+
+;Assessing the data
+: The next step was to assess the quality of my data and calculate some statistics.
+
+...
 
 == Conclusion ==
 
