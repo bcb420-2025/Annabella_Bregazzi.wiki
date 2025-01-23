@@ -79,7 +79,7 @@ RUN R -e 'BiocManager::install("GEOquery")'
 I then ran the following updated commands:
 ```
 docker build -t bcb420-image .
-docker run -p 8787:8787 -e PASSWORD=Password123 bcb420-image
+docker run -v "$(pwd)":/home/rstudio/projects -p 8787:8787 -e PASSWORD=Password123 bcb420-image
 ```
 
 
