@@ -26,21 +26,30 @@ __TOC__
 * Maps to unique human gene identifiers
 * Has sufficient coverage
 * Profiled by high throughput sequencing
+* Is human cells or tissue
 
 ;Browsing for interesting topics
-: I visited [[ Gene Expression Omnibus (GEO) | https://www.ncbi.nlm.nih.gov/sites/GDSbrowser/ ]]
+: I visited [[ Gene Expression Omnibus (GEO) | https://www.ncbi.nlm.nih.gov/sites/GDSbrowser/ ]] to look for my dataset and considered topics of interest to me. I want to work for a company I found looking into early detection for ovarian cancer, but I know this was already showcased by Prof. Isserlin, so I decided to consider other datasets.
 
-: $ <code>docker run -e PASSWORD=Password123 -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2025-arm64</code>
+A close family friend of mine who has cared for me and my parents when I was little recently got diagnosed with breast cancer. They were able to detect it very early via some form of artificial intelligence whereby the physician in charge said they would have missed it if not for the AI-assistance.
 
-{| class="wikitable" style="margin:auto"
-|-
-| '''Username''' || ''rstudio''
-|-
-| '''Password''' || ''Password123''
-|}
+I found a [[ dataset | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268662 ]] that meets the above requirements, with the following characteristics:
+* Is RNASeq data
+* Available via GEO2R
+* Published in August 2024
+* Has an [[ associated publication | https://www.cell.com/iscience/fulltext/S2589-0042(24)01907-2?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2589004224019072%3Fshowall%3Dtrue ]]
+* Has cancerous breast tissue, and normal breast tissue (2 conditions)
+* Maps to lots of unique human gene identifiers
+* Has sufficient coverage (as per the publication and PE150 read length)
+* Profiled by high throughput sequencing (Illumina NovaSeq 6000) 
+* Is homo sapiens single cells from breast tissue
 
-;Creating a basic RNotebook
-: Using the RStudio interface, I created a new RNotebook and started generating a toy matrix of random integers using <code>sample()</code> of numbers from 1 to 100 with replacement.
+It has accession GSE268662.
+
+Given this topic is close to my heart, I have selected it to move forwards to the next step of initial processing.
+
+;Initial processing
+: ...
 
 ```r
 toy_matrix <- matrix(sample(1:100, 50, replace=TRUE), nrow=5, ncol=10)
