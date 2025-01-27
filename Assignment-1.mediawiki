@@ -33,15 +33,17 @@ __TOC__
 
 : A close family friend of mine who has cared for me and my parents when I was little recently got diagnosed with breast cancer. They were able to detect it very early via some form of artificial intelligence whereby the physician in charge said they would have missed it if not for the AI-assistance.
 
-: I found a [[ dataset | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268662 ]] (accession GSE268662) that meets the above requirements, with the following characteristics:
-* Is RNASeq data
+: Upon the comment from Prof. Isserlin on my dataset, I realized the study I primarily chose [[ (accession GSE268662) | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268662 ]] sourced their raw counts from another study. I pivoted to this study instead.
+
+: This [[ dataset | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176078 ]] (accession GSE176078) that meets the above requirements, with the following characteristics:
+* Is RNASeq data and contains raw counts
 * Available via GEO2R
-* Published in August 2024
-* Has an [[ associated publication | https://www.cell.com/iscience/fulltext/S2589-0042(24)01907-2?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2589004224019072%3Fshowall%3Dtrue ]]
-* Has cancerous breast tissue, and normal breast tissue (2 conditions)
+* Published in July 2021
+* Has an [[ associated publication | https://pmc.ncbi.nlm.nih.gov/articles/PMC9044823/ ]]
+* Contains 26 primary tumours from three major clinical subtypes of breast cancer (11 ER+, 5 HER2+, 10 TNBC) (3 subtypes)
 * Maps to lots of unique human gene identifiers
-* Has sufficient coverage (as per the publication and PE150 read length)
-* Profiled by high throughput sequencing (Illumina NovaSeq 6000) 
+* Has sufficient coverage (as per the methods describing seq specs)
+* Profiled by high throughput sequencing (Illumina NextSeq 500) 
 * Is homo sapiens single cells from breast tissue
 
 : Given this topic is close to my heart, I have selected it to move forwards to the next step of initial processing.
@@ -92,8 +94,8 @@ library(GEOquery)
 I found I had successfully accessed this package. After browsing the <code>GEOquery</code> vignettes, I ran the following commands to download my dataset.
 
 ```r
-gse <- getGEO("GSE268662",GSEMatrix=FALSE)
-gse_mat <- getGEO("GSE268662",GSEMatrix=TRUE)
+gse <- getGEO("GSE176078",GSEMatrix=FALSE)
+gse_mat <- getGEO("GSE176078",GSEMatrix=TRUE)
 ```
 
 ;Assessing the data
