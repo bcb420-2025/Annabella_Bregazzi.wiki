@@ -101,6 +101,8 @@ gse_mat <- getGEO("GSE176078",GSEMatrix=TRUE)
 ;Assessing the data
 : The next step was to assess the quality of my data and calculate some statistics.
 
+TODO : modify RNotebook to use new dataset for statistical specs... GSE176078
+
 ...
 
 == Conclusion ==
