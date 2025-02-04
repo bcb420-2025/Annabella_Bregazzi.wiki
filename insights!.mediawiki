@@ -4,6 +4,8 @@ __TOC__
 
 After going through all of the lecture slides, I am very pleased to see all of the support for working with the data, analyzing it, and normalizing it. I am looking forwards to exploring this now that I have seen the lecture material cover this in detail :)
 
+I am noticing, however, that Docker takes an extremely long time to install packages via Bioconductor. Much longer than on a local RStudio environment, but I know there are benefits to this container. Just an observation I have been seeing again and again.
+
 '''Dated:''' ''Tuesday, February 4th, 2025''
 
 == A1 Initial Thoughts ==
