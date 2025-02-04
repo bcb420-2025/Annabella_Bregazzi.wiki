@@ -1,5 +1,11 @@
 __TOC__
 
+=== A1 Intermediate Thoughts ===
+
+After going through all of the lecture slides, I am very pleased to see all of the support for working with the data, analyzing it, and normalizing it. I am looking forwards to exploring this now that I have seen the lecture material cover this in detail :)
+
+'''Dated:''' ''Tuesda, February 4th, 2025''
+
 === A1 Initial Thoughts ===
 
 I am finding assignment 1 to be interesting, although I am not sure about how to actually calculate statistical information from the data. I wish I had more support on this part of the assignment.
