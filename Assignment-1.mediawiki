@@ -60,9 +60,9 @@ if (!require("BiocManager", quietly = TRUE))
 BiocManager::install("GEOquery")
 ```
 
-There was a numerous amount of package installation difficulties. I believe the current versions of lots of packages within this image are outdated. I opted to update all packages to the latest version available to implement best practice, and it still failed to install.
+: There was a numerous amount of package installation difficulties. I believe the current versions of lots of packages within this image are outdated. I opted to update all packages to the latest version available to implement best practice, and it still failed to install.
 
-To troubleshoot, I modified my Dockerfile to be as follows:
+: To troubleshoot, I modified my Dockerfile to be as follows:
 ```Dockerfile
 # changed release from 3_18 to devel (latest version)
 FROM bioconductor/bioconductor_docker:devel
@@ -78,7 +78,7 @@ xaringan bookdown gprofiler2
 RUN R -e 'BiocManager::install("GEOquery")'
 ```
 
-I then ran the following updated commands:
+: I then ran the following updated commands:
 ```sh
 docker build -t bcb420-image .
 ```
@@ -86,19 +86,31 @@ docker build -t bcb420-image .
 docker run -e PASSWORD=Password123 -v "$(pwd)":/home/rstudio/projects -p 8787:8787 bcb420-image
 ```
 
-This ran an image correctly. I realized re-installing <code>GEOquery</code> now was unnecessary, so upon running
+: This ran an image correctly. I realized re-installing <code>GEOquery</code> now was unnecessary, so upon running
 ```r
 library(GEOquery)
 ```
 
-I found I had successfully accessed this package. After browsing the <code>GEOquery</code> vignettes, I ran the following commands to start looking at my dataset.
+: I found I had successfully installed and loaded this package. 
+
+: After looking at the lecture slides, I knew I wanted to modify my Dockerfile to install <code>edgeR</code>, <code>DESeq2</code>, and <code>limma</code> so I had the proper environment set up for following along with Prof. Isserlin's example.
+
+: This consisted of adding
+```Dockerfile
+RUN R -e 'BiocManager::install("edgeR")'
+RUN R -e 'BiocManager::install("DESeq2")'
+RUN R -e 'BiocManager::install("limma")'
+```
+: to the end of my Dockerfile, and subsequently rebuilding and restarting the Docker image.
+
+;Assessing the data
+: After browsing the <code>GEOquery</code> vignettes, I ran the following commands to start looking at my dataset.
 
 ```r
 gse <- getGEO("GSE176078",GSEMatrix=FALSE)
 ```
 
-;Assessing the data
-: To assess my data, I aggregated the total number of samples under each condition.
+I aggregated the total number of samples under each condition.
 
 {| class="wikitable" style="margin:auto"
 |-
@@ -107,15 +119,6 @@ gse <- getGEO("GSE176078",GSEMatrix=FALSE)
 | ''HER2+'' || ''X''
 |}
 
-After looking at the lecture slides, I knew I wanted to modify my Dockerfile to install `edgeR`, `DESeq2`, and `limma` so I had the proper environment set up for following along with Prof. Isserlin's example.
-
-This consisted of adding
-```Dockerfile
-RUN R -e 'BiocManager::install("edgeR")'
-RUN R -e 'BiocManager::install("DESeq2")'
-RUN R -e 'BiocManager::install("limma")'
-```
-to the end of my Dockerfile, and subsequently rebuilding and restarting the Docker image.
 
 ;Normalizing the data
 
