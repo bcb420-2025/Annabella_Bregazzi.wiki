@@ -4,7 +4,7 @@ __TOC__
 
 After going through all of the lecture slides, I am very pleased to see all of the support for working with the data, analyzing it, and normalizing it. I am looking forwards to exploring this now that I have seen the lecture material cover this in detail :)
 
-'''Dated:''' ''Tuesda, February 4th, 2025''
+'''Dated:''' ''Tuesday, February 4th, 2025''
 
 === A1 Initial Thoughts ===
 
