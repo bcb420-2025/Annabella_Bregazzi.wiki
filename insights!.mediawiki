@@ -1,42 +1,42 @@
 __TOC__
 
-=== A1 Intermediate Thoughts ===
+== A1 Intermediate Thoughts ==
 
 After going through all of the lecture slides, I am very pleased to see all of the support for working with the data, analyzing it, and normalizing it. I am looking forwards to exploring this now that I have seen the lecture material cover this in detail :)
 
 '''Dated:''' ''Tuesday, February 4th, 2025''
 
-=== A1 Initial Thoughts ===
+== A1 Initial Thoughts ==
 
 I am finding assignment 1 to be interesting, although I am not sure about how to actually calculate statistical information from the data. I wish I had more support on this part of the assignment.
 
 '''Dated:''' ''Thursday, January 23rd, 2025''
 
-=== Real Quiz ===
+== Real Quiz ==
 
 The quiz went great! I am very happy with it :)
 
 '''Dated:''' ''Tuesday, January 21st, 2025''
 
-=== R Basics ===
+== R Basics ==
 
 Although the R Basics preparatory work is useful and comprehensive, I find it difficult to determine which components are outdated versus which are expected as part of the preparatory work. Maybe not all the tasks need to be completed, but I will try my best to complete them and document where I struggle to do so.
 
 '''Dated:''' ''Saturday, January 18th, 2025''
 
-=== Mock Quiz ===
+== Mock Quiz ==
 
 The mock quiz today was trickier than I expected. Especially since you can only do each command in one line of code and I normally use dplyr for my data frame management. So to not be able to use that, I was surprised. After taking up the quiz, the answers make sense and are good to know. I am glad we got to do the mock quiz so I know what to expect in the real quiz next week!
 
 '''Dated:''' ''Tuesday, January 14th, 2025''
 
-=== Discussion Board ===
+== Discussion Board ==
 
 Nobody responded to my discussion post for help on MediaWiki syntax and it has been 5 days! I wish we had a Piazza... I am curious about the mock quiz in today's lecture. I am wondering if maybe the discussion board will be brought up then as well. Fingers crossed!
 
 '''Dated:''' ''Tuesday, January 14th, 2025''
 
-=== Pet Peeves ===
+== Pet Peeves ==
 
 I am frustrated by the reference tag links not working. I wanted to include separate sections for footnotes and references, but I cannot get the links to work for even just one section of references. I posted a question about it on the discussion board, so I hope I can get some help and resolution soon since I keep trying to fix it and research what I can do to fix it but end up with extension requirements I cannot implement to this particular form of wiki on GitHub. In a similar vein, I cannot figure out how to change the colour of text in my Journal table, which I thought would be fun for colour coding my entries. I didn't give it too much thought when it didn't work beyond a couple more tries because I am hoping the resolution of the reference issue will give me a better idea at how to debug issues like this. 
 
@@ -44,13 +44,13 @@ I am also really struggling to size my images properly. It looks quite weird on 
 
 '''Dated:''' ''Thursday, January 9th, 2025''
 
-=== Confusion ===
+== Confusion ==
 
 I find templates quite confusing. I wonder if they are available for MediaWiki. Although I have run out of time, I have learned a lot today about wikis, and MediaWiki. I am also quite confused about what my insights and journal entries are supposed to look like, or what they must contain. I am sure I will get more clarity as time goes on...
 
 '''Dated:''' ''Tuesday, January 7th, 2025''
 
-=== Docker ===
+== Docker ==
 
 Docker seems brittle and not very well maintained from what I have seen so far. I really do think the idea of encapsulating applications or services as opposed to entire "machines" is smart, however Docker seems to be so finnicky and I have had various coworkers groan at the mention of Docker. However, its power is likely worth the pain.
 
