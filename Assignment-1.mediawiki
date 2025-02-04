@@ -129,7 +129,7 @@ gse <- getGEO("GSE176078",GSEMatrix=FALSE)
 
 ;Interpreting and documenting
 
-I made sure to link questions at the bottom of the report for easier marking.
+: I made sure to link questions at the bottom of the report for easier marking.
 
 == Conclusion ==
 
