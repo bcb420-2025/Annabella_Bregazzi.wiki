@@ -48,7 +48,7 @@ __TOC__
 
 : Given this topic is close to my heart, I have selected it to move forwards to the next step of initial processing.
 
-;Loading the dataset
+;Preparing the environment
 : First, I ran my Docker image as per [[Docker]].
 
 : Then, from <code>projects/</code>, I created a new [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/a1_notebook.Rmd ]] and ran the following code to install <code>GEOquery</code>...
@@ -103,14 +103,15 @@ RUN R -e 'BiocManager::install("limma")'
 ```
 : to the end of my Dockerfile, and subsequently rebuilding and restarting the Docker image.
 
-;Assessing the data
+;Downloading the data
 : After browsing the <code>GEOquery</code> vignettes, I ran the following commands to start looking at my dataset.
 
 ```r
 gse <- getGEO("GSE176078",GSEMatrix=FALSE)
 ```
 
-I aggregated the total number of samples under each condition.
+;Assessing the data
+: I aggregated the total number of samples under each condition.
 
 {| class="wikitable" style="margin:auto"
 |-
@@ -120,11 +121,15 @@ I aggregated the total number of samples under each condition.
 |}
 
 
+;Mapping the data
+
+;Cleaning the data
+
 ;Normalizing the data
 
-;Plotting the data
+;Interpreting and documenting
 
-...
+I made sure to link questions at the bottom of the report for easier marking.
 
 == Conclusion ==
 
