@@ -91,17 +91,35 @@ This ran an image correctly. I realized re-installing <code>GEOquery</code> now 
 library(GEOquery)
 ```
 
-I found I had successfully accessed this package. After browsing the <code>GEOquery</code> vignettes, I ran the following commands to download my dataset.
+I found I had successfully accessed this package. After browsing the <code>GEOquery</code> vignettes, I ran the following commands to start looking at my dataset.
 
 ```r
 gse <- getGEO("GSE176078",GSEMatrix=FALSE)
-gse_mat <- getGEO("GSE176078",GSEMatrix=TRUE)
 ```
 
 ;Assessing the data
-: The next step was to assess the quality of my data and calculate some statistics.
+: To assess my data, I aggregated the total number of samples under each condition.
 
-TODO : modify RNotebook to use new dataset for statistical specs... GSE176078
+{| class="wikitable" style="margin:auto"
+|-
+| '''Sample Type''' || '''Number of Samples'''
+|-
+| ''HER2+'' || ''X''
+|}
+
+After looking at the lecture slides, I knew I wanted to modify my Dockerfile to install `edgeR`, `DESeq2`, and `limma` so I had the proper environment set up for following along with Prof. Isserlin's example.
+
+This consisted of adding
+```Dockerfile
+RUN R -e 'BiocManager::install("edgeR")'
+RUN R -e 'BiocManager::install("DESeq2")'
+RUN R -e 'BiocManager::install("limma")'
+```
+to the end of my Dockerfile, and subsequently rebuilding and restarting the Docker image.
+
+;Normalizing the data
+
+;Plotting the data
 
 ...
 
