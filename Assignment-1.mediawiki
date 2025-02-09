@@ -62,21 +62,10 @@ BiocManager::install("GEOquery")
 
 : There was a numerous amount of package installation difficulties. I believe the current versions of lots of packages within this image are outdated. I opted to update all packages to the latest version available to implement best practice, and it still failed to install.
 
-: To troubleshoot, I modified my Dockerfile to be as follows:
-```Dockerfile
-# changed release from 3_18 to devel (latest version)
-FROM bioconductor/bioconductor_docker:devel
+: To troubleshoot, I modified my [[ Dockerfile | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/Dockerfile ]]:
 
-RUN install2.r \
--d TRUE \
--r "https://cran.rstudio.com" \
-RColorBrewer ggplot2 devtools \
-rmarkdown httr knitr \
-xaringan bookdown gprofiler2
-
-# command to install GEOquery
-RUN R -e 'BiocManager::install("GEOquery")'
-```
+* Changing the release from <code>3_18</code> to <code>devel</code> (latest version).
+* Adding <code>RUN R -e 'BiocManager::install("GEOquery")'</code> to install <code>GEOquery</code>.
 
 : I then ran the following updated commands:
 ```sh
@@ -110,16 +99,93 @@ RUN R -e 'BiocManager::install("limma")'
 gse <- getGEO("GSE176078",GSEMatrix=FALSE)
 ```
 
+```r
+filenames <- getGEOSuppFiles(geo_id,
+                             fetch_files = FALSE)
+```
+
+: I wrote this function to check if the data has already been downloaded before downloading it via <code>GEOquery</code>. It also encompasses the unzipping of all necessary TAR files and GZIP files, which vary depending on the data we specifically request.
+```r
+datapath <- file.path(getwd(), "data", geo_id)
+samplepath <- file.path(datapath, "samples")
+
+download_if <- function(filenames, idx) {
+  filename <- filenames$fname[idx]
+  filepath <- file.path(datapath, filename)
+  if (!file.exists(filepath)) {
+    file = getGEOSuppFiles(geo_id,
+                           filter_regex = filename,
+                           baseDir = file.path(getwd(), "data"), 
+                           fetch_files = TRUE)
+    if (!file) return(NULL)
+    if (idx == 1) {
+      # untar to samples/
+      untar(filepath, exdir=samplepath)
+      sample_tars <- list.files(samplepath,
+                                pattern="(.tar.gz)$", 
+                                full.names=TRUE)
+      # unzip all sample tars
+      for (i in 1:length(sample_tars)) {
+        untar(sample_tars[i], exdir=samplepath)
+      }
+      return(samplepath)
+    } else {
+      untar(filepath, exdir=datapath)
+      return(datapath)
+    }
+  }
+  return(filepath)
+}
+```
+
+: This function properly downloaded the data to the respective directories, but it returned the filepath where the data was downloaded, so the return value was not an actual dataset yet. I needed to look at the data before fine-tuning my download functions and directory organization.
+
+```r
+raw_tar <- download_if(filenames, 1)
+sc_rna_seq <- download_if(filenames, 2)
+raw_counts <- download_if(filenames, 3)
+```
+
 ;Assessing the data
-: I aggregated the total number of samples under each condition.
+: After downloading the datasets, I looked through the files present and found the one I was looking for. 
+
+: Each sample has its own folder containing 
+{| class="wikitable" style="margin:auto"
+|-
+| ''Metadata''
+|-
+| ''Count matrix genes''
+|-
+| ''Count matrix barcodes''
+|-
+| ''Sparse count matrix''
+|}
+: where the barcodes are 16-nucleotide fragments with their associated counts. 
+
+: However, there is a file present called <code> GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt </code>, which is actually a <code> TSV </code>, with a dimension of 
+```r
+[1] 58387    25
+```
+: containing the bulk RNAseq from <code> 24 samples </code> (columns) by <code> 58,387 genes </code> where each cell contains raw counts.
+
+: So, beautifully and sadly, I did not need all the data files from my downloading functions, which simplified my final RNotebook :,)
+
+: Since present was only 24 of the 26 samples for the bulk RNA seq raw counts, I needed to filter out these sample names for my analysis.
+
+: The <code>FILE</code> file contained this information, so crossing it with the rownames of the bulk raw counts table, I aggregated the total number of samples present under each condition.
 
 {| class="wikitable" style="margin:auto"
 |-
 | '''Sample Type''' || '''Number of Samples'''
 |-
 | ''HER2+'' || ''X''
+|-
+| ''EEEEE'' || ''Y''
+|-
+| ''EEEEE'' || ''Y''
+|-
+| ''EEEEE'' || ''Y''
 |}
-
 
 ;Mapping the data
 
