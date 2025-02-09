@@ -162,7 +162,11 @@ raw_counts <- download_if(filenames, 3)
 |}
 : where the barcodes are 16-nucleotide fragments with their associated counts. 
 
-: However, there is a file present called <code> GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt </code>, which is actually a <code> TSV </code>, with a dimension of 
+: However, there is a file present called
+```r
+GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt 
+```
+: which is actually a <code> TSV </code>, with a dimension of 
 ```r
 [1] 58387    25
 ```
