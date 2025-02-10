@@ -180,15 +180,15 @@ GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt
 
 {| class="wikitable" style="margin:auto"
 |-
-| '''Sample Type''' || '''Number of Samples'''
+| '''Sample Type''' || '''Number of Samples''' || '''Percentage'''
 |-
-| ''HER2+'' || ''X''
+| ''HER2+'' || ''2'' || ''8.33''
 |-
-| ''EEEEE'' || ''Y''
+| ''HER2+/ER+'' || ''2'' || ''8.33''
 |-
-| ''EEEEE'' || ''Y''
+| ''TNBC'' || ''8'' || ''33.33''
 |-
-| ''EEEEE'' || ''Y''
+| ''ER+'' || ''12'' || ''50''
 |}
 
 ;Mapping the data
