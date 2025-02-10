@@ -56,11 +56,10 @@ __TOC__
 ```r
 if (!require("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
-
 BiocManager::install("GEOquery")
 ```
 
-: There was a numerous amount of package installation difficulties. I believe the current versions of lots of packages within this image are outdated. I opted to update all packages to the latest version available to implement best practice, and it still failed to install.
+: However, there were numerous package installation difficulties. I believe the current versions of lots of packages within this image are outdated. I opted to update all packages to the latest version available to implement best practice, and it still failed to install.
 
 : To troubleshoot, I modified my [[ Dockerfile | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/Dockerfile ]]:
 
@@ -82,15 +81,18 @@ library(GEOquery)
 
 : I found I had successfully installed and loaded this package. 
 
-: After looking at the lecture slides, I knew I wanted to modify my Dockerfile to install <code>edgeR</code>, <code>DESeq2</code>, and <code>limma</code> so I had the proper environment set up for following along with Prof. Isserlin's example.
+: After looking at the lecture slides, I knew I wanted to modify my Dockerfile to install <code>edgeR</code>, <code>DESeq2</code>, <code>biomaRt</code> and <code>limma</code> so I had the proper environment set up for following along with Prof. Isserlin's example.
 
 : This consisted of adding
 ```Dockerfile
 RUN R -e 'BiocManager::install("edgeR")'
 RUN R -e 'BiocManager::install("DESeq2")'
+RUN R -e 'BiocManager::install("biomaRt")'
 RUN R -e 'BiocManager::install("limma")'
 ```
 : to the end of my Dockerfile, and subsequently rebuilding and restarting the Docker image.
+
+: I realize now this is the merit of Dockerfile, but I find it difficult to know which packages I will need at the beginning of my work in most cases. There is probably a way to add packages to the image as you go? I will need to look into this...
 
 ;Downloading the data
 : After browsing the <code>GEOquery</code> vignettes, I ran the following commands to start looking at my dataset.
@@ -176,7 +178,47 @@ GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt
 
 : Since present was only 24 of the 26 samples for the bulk RNA seq raw counts, I needed to filter out these sample names for my analysis.
 
-: The <code>FILE</code> file contained this information, so crossing it with the rownames of the bulk raw counts table, I aggregated the total number of samples present under each condition.
+: I pulled the necessary sample characteristics with the following code.
+
+```r
+samples <- gse@gsms
+
+types <- do.call(rbind,
+                 lapply(samples,,
+                        FUN=function(x, ...){
+                          c(x@header$title,
+                            x@header$characteristics_ch1)
+                        }
+                      )
+                 )
+```
+: And I performed cleanup, and filtering as follows.
+```r
+types <- types[,c(1,2)]
+colnames(types) <- c("sample", "subtype")
+types[,"subtype"] <- gsub(types[,"subtype"],
+                          pattern = "clinical_subtype: ",
+                          replacement = "")
+
+present <- colnames(raw_counts)
+present <- present[2:length(present)]
+types <- types[which(types[,"sample"] %in% present),]
+```
+: I aggregated my results to see the clinical subtype spreads...
+```r
+her2 = length(which(types[,"subtype"] == "HER2+"))
+her2er = length(which(types[,"subtype"] == "HER2+/ER+"))
+tnbc = length(which(types[,"subtype"] == "TNBC"))
+er = length(which(types[,"subtype"] == "ER+"))
+total = sum(her2, her2er, tnbc, er)
+
+subtype_counts = data.frame(c(her2, her2er, tnbc, er, total), 
+                   row.names = c("HER2+", "HER2+/ER+", "TNBC", "ER+", "Total"))
+subtype_counts$Percentages = subtype_counts[,1] * 100 / total
+colnames(subtype_counts) = c("Counts", "Percentages")
+subtype_counts
+```
+: However, I opted to use the `echo=FALSE` functionality to hide my code, while displaying the output to produce the following table.
 
 {| class="wikitable" style="margin:auto"
 |-
