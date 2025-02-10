@@ -168,11 +168,11 @@ raw_counts <- download_if(filenames, 3)
 ```r
 GSE176078_Wu_etal_2021_bulkRNAseq_raw_counts.txt 
 ```
-: which is actually a <code> TSV </code>, with a dimension of 
+: which is actually a <code>TSV</code>, with a dimension of 
 ```r
 [1] 58387    25
 ```
-: containing the bulk RNAseq from <code> 24 samples </code> (columns) by <code> 58,387 genes </code> where each cell contains raw counts.
+: containing the bulk RNAseq from <code>24 samples</code> (columns) by <code>58,387 genes</code> where each cell contains raw counts.
 
 : So, beautifully and sadly, I did not need all the data files from my downloading functions, which simplified my final RNotebook :,)
 
@@ -234,6 +234,7 @@ subtype_counts
 |}
 
 ;Mapping the data
+: I wasn't sure which gene symbols were present in the data. I looked at the publication and could not find any useful information on this. However, I did find that <code>GRCh38</code> was used.
 
 ;Cleaning the data
 
