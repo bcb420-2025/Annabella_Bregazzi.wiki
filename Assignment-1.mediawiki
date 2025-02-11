@@ -236,6 +236,10 @@ subtype_counts
 ;Mapping the data
 : I wasn't sure which gene symbols were present in the data. I looked at the publication and could not find any useful information on this. However, I did find that <code>GRCh38</code> was used.
 
+: I was looking around for a very long time trying to figure out which gene symbols I had present. Most appeared to be HGNC already; however, there were numerous genes like <code>RP11-34P13.3</code>, <code>RP11-33E12.2</code>, <code>RP11-290M5.2</code>, ...
+
+: It appears these genes are manually curated genes from the Havana Project. [[This forum | https://www.biostars.org/p/51456/#51462]] was the breakthrough I finally needed to understand this.  RP stands for [[Roswell Park | https://www.roswellpark.org/]]--
+
 ;Cleaning the data
 
 ;Normalizing the data
