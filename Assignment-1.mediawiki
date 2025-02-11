@@ -246,7 +246,25 @@ subtype_counts
 
 ;Interpreting and documenting
 
-: I made sure to link questions at the bottom of the report for easier marking.
+: I made sure to link questions at the bottom of the report for easier marking. To do this, I added tags to the sections where I specifically answer these questions in my report above, like this:
+
+```rmd
+#### Why is the dataset of interest to you?
+```
+
+: Then, I cite the question at the end like shown.
+```rmd
+- [Why is the dataset of interest to you?](#why-is-the-dataset-of-interest-to-you)
+```
+: This way, the header tags can be there for linking the questions to the proper sections, but these sections do not appear in the table of contents, which is my preference for this functionality (since this is what the links at the end of the page are for!).
+
+: For citing R packages using `.bib`, I used the command 
+```r
+write_bib("GEOquery")
+```
+: to return to stdout the `bib` formatted reference. 
+
+: There is a `file` parameter, however it overwrote my previous bib entries, so instead I believe it is easier to simply copy and append the bib entry for said package to the end of the bib file.
 
 == Conclusion ==
 
