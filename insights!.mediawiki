@@ -1,5 +1,13 @@
 __TOC__
 
+== A1 Final Thoughts == 
+
+That was kind of a scramble at the end! I really hope my Rmd compiles for Prof. Isserlin since it did for me. I guess we will see. The html looks good though, so at least there is that.
+
+I really enjoyed the graphing, however my data looks quite weird. I wonder if there was more time if I would better understand what is going on here... I hope to learn more in the next part of the assigment! And I will give myself more time so I am not crunched at the end like I was today lol. School is hard!
+
+'''Dated:''' ''Tuesday, February 11th, 2025''
+
 == A1 Intermediate Thoughts ==
 
 After going through all of the lecture slides, I am very pleased to see all of the support for working with the data, analyzing it, and normalizing it. I am looking forwards to exploring this now that I have seen the lecture material cover this in detail :)
