@@ -362,10 +362,10 @@ write_bib("GEOquery")
 
 == Conclusion ==
 
-
+This assignment was a LOT more than I was expecting. I learned some pretty valuable things, I just ran out of time at the end!
 
 == Outlook ==
 
-
+I am excited to continue this work and I will give myself more time for the next part of the assignment :)
 
 [[Assignment 1 | Top of page]]
