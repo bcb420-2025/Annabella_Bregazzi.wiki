@@ -1,4 +1,4 @@
-Entry 6 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/a1/a1_notebook.Rmd ]] ; And [[html | https://html-preview.github.io/?url=https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A1_ANNABELLA_BREGAZZI.nb.html]]
+Entry 6 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/a1/a1_notebook.Rmd ]] ; And [[html | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A1_ANNABELLA_BREGAZZI.nb.html]]
 
 __TOC__
 
@@ -11,7 +11,7 @@ __TOC__
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''3 hours'' || ''X hours''
+| ''3 hours'' || ''20 hours''
 |}
 
 == Progress ==
@@ -238,11 +238,105 @@ subtype_counts
 
 : I was looking around for a very long time trying to figure out which gene symbols I had present. Most appeared to be HGNC already; however, there were numerous genes like <code>RP11-34P13.3</code>, <code>RP11-33E12.2</code>, <code>RP11-290M5.2</code>, ...
 
-: It appears these genes are manually curated genes from the Havana Project. [[This forum | https://www.biostars.org/p/51456/#51462]] was the breakthrough I finally needed to understand this.  RP stands for [[Roswell Park | https://www.roswellpark.org/]]--
+: It appears these genes are manually curated genes from the Havana Project. [[This forum | https://www.biostars.org/p/51456/#51462]] was the breakthrough I finally needed to understand this.  RP stands for [[Roswell Park | https://www.roswellpark.org/]] in reference to the early BAC clones, thus symbolizing uncharacterized genes.
+
+: This stuck me for a long time trying to figure out what these were and why their gene symbols were not aligned with the rest of the gene symbols (for the most part--there were some unusual ones even still).
+
+: For the most part, I converted all unversioned genes
+
+```r
+convert_if <- function(genes) {
+  conversion_filepath <- "conversion.rds"
+  # if conversion file exists
+  if(file.exists(conversion_filepath)) {
+    # read it in
+    conversion <- readRDS(conversion_filepath)
+  } else { # otherwise, fetch it
+    # all genes without '-'
+    all_symbol <- genes[grep(genes, pattern = "^[^-]*$")]
+    # all genes with '-'
+    all_trans <- genes[grep(genes, pattern = "^.*[-]+.*$")]
+    conversion <- getBM(attributes =
+                          c("hgnc_symbol"),
+                        filters = 
+                          c("hgnc_symbol"),
+                        values = all_symbol,
+                        mart = dataset)
+    # and save it
+    saveRDS(conversion, conversion_filepath)
+  }
+  return(conversion)
+}
+```
+
+: And dropped the duplicates, since a majority of them were transcripts of uncharacterized genes and so did not have HUGO symbols anyways.
+
+```r
+# add unversioned column to denote unversioned gene name
+raw_counts$unversioned <- gsub("[.]\\d+", "", rownames(raw_counts))
+# remove rows with duplicate unversioned names
+raw_counts <- raw_counts[- which(duplicated(raw_counts$unversioned)),]
+# change the rownames to be unversioned
+rownames(raw_counts) <- raw_counts$unversioned
+# remove unversioned column
+raw_counts <- raw_counts[, !(names(raw_counts) %in% c("unversioned"))]
+```
+
+This allowed me to finally get my mapped and current up-to-date HUGO symbols into my raw counts dataset.
+
+```r
+mapped <- conversion$hgnc_symbol
+raw_counts <- raw_counts[which(rownames(raw_counts) %in% mapped),]
+```
 
 ;Cleaning the data
+: My data is very much weird looking. I think maybe I filtered too much, or not enough--I am not sure. I used <code>edgeR</code> to calculate <code>CPM</code> and filter the data as shown:
+
+```r
+counts_matrix <- as.matrix(raw_counts)
+min_num <- 5
+
+# remove min number of samples
+keep <- rowSums(edgeR::cpm(counts_matrix) > 1) > min_num
+filtered_matrix <- counts_matrix[keep,]
+# filter out all NA's
+filtered_matrix <- na.omit(filtered_matrix)
+```
+
+: I then learnt how to use <code>RColorBrewer</code> which I really like!!!
+
+```{r}
+library(RColorBrewer)
+```
+
+```r
+plot_density <- function(matrix, title) {
+  nsamples <- ncol(matrix)
+  col <- colorRampPalette( brewer.pal(12,"Paired") )(nsamples)
+  
+  cpm <- edgeR::cpm(matrix)
+
+  plot(density(cpm[,1]), col=col[1], lwd=2, 
+       ylim=c(0,0.1), xlim=c(0,900), las=2, main="", xlab="")
+  title(main=title, xlab="CPM")
+  for (i in 2:nsamples){
+    den <- density(cpm[,i])
+    lines(den$x, den$y, col=col[i], lwd=2)
+  }
+}
+
+plot_density(filtered_matrix, "Filtered, unnormalized")
+```
+
+: This is where my plots look funky. But I thought maybe my normalized would look better!
 
 ;Normalizing the data
+
+: It didn't...
+
+: Normalizing with <code>edgeR</code> was fairly simple, however plotting after this point got into a huge mess for me.
+
+: See my notebook for more...
 
 ;Interpreting and documenting
 
