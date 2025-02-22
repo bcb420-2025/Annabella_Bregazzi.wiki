@@ -6,4 +6,5 @@
 *# [[Bioinfo Basics]]
 *# [[Mock Quiz]]
 *# [[Assignment 1]]
+*# [[Annotation Resource]]
 * [[insights!]]
