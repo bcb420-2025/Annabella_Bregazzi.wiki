@@ -15,4 +15,4 @@ Entry 6 of [[Home#Journal | Journal]]
 # '''What identifiers are associated with these annotations?'''
 #* Here...
 
-[[Top of page]]
+[[Annotation Resource | Top of page]]
