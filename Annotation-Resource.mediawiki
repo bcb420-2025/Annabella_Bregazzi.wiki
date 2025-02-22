@@ -3,16 +3,25 @@ Entry 6 of [[Home#Journal | Journal]]
 = gnomAD =
 
 # '''What sort of data is it? What sort of information does it offer us?'''
-#* Data...
+#* The ''Genome Aggregation Database'' ([[gnomAD | https://gnomad.broadinstitute.org/]]) contains exome and genome sequences. All raw data has been processed and variant-called to increase consistency. The dataset contains individuals sequenced using multiple methods, and so varying coverage is incorporated to the variant frequency calculations.
 # '''When and where was it published?'''
 #* Here...
 # '''Is this annotation set updated regularly or is it a static source?'''
 #* Answer...
 # '''Where can I find this data?'''
-#* The data can be downloaded from...
+#* The full gnomAD datasets are available for download [[here | https://gnomad.broadinstitute.org/downloads]].
 # '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
 #* Data...
 # '''What identifiers are associated with these annotations?'''
 #* Here...
+
+== Related resources ==
+* Articles
+** [[gnomAD publication | https://onlinelibrary.wiley.com/doi/10.1002/humu.24309]]
+* Videos
+** [[gnomAD Tips & Tricks | https://www.broadinstitute.org/videos/mpg-primer-using-gnomad-tips-and-tricks]]
+** [[Using gnomAD to interpret human genetic variation | https://www.broadinstitute.org/videos/gnomad-using-large-genomic-data-sets-interpret-human-genetic-variation]]
+** [[Variant Interpretation with gnomAD | https://rarediseasegenomics.org/blog/six-lessons-for-variant-interpretation]]
+
 
 [[Annotation Resource | Top of page]]
