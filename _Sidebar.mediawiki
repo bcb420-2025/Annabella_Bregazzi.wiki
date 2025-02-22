@@ -6,5 +6,5 @@
 *# [[Bioinfo Basics]]
 *# [[Mock Quiz]]
 *# [[Assignment 1]]
-*# [[gnomAD]]
+*# [[Annotation Resource | gnomAD]]
 * [[insights!]]
