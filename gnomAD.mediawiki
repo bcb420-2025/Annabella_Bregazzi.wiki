@@ -1,6 +1,6 @@
 Entry 6 of [[Home#Journal | Journal]]
 
-= Annotation Resource =
+= gnomAD =
 
 # '''What sort of data is it? What sort of information does it offer us?'''
 #* Data...
