@@ -1,8 +1,18 @@
+Entry 6 of [[Home#Journal | Journal]]
+
 = Annotation Resource =
 
-=== What sort of data is it? What sort of information does it offer us? ===
+# '''What sort of data is it? What sort of information does it offer us?'''
+#* Data...
+# '''When and where was it published?'''
+#* Here...
+# '''Is this annotation set updated regularly or is it a static source?'''
+#* Answer...
+# '''Where can I find this data?'''
+#* The data can be downloaded from...
+# '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
+#* Data...
+# '''What identifiers are associated with these annotations?'''
+#* Here...
 
-
-
-
-
+[[Top of page]]
