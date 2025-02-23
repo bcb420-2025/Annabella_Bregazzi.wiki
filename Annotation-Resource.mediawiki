@@ -39,7 +39,7 @@ Entry 6 of [[Home#Journal | Journal]] ; Also, see [[other annotation resources |
 | Region || 1:55039447-55064852
 |}
 
-**Expected and observed variant counts for the primary transcript.
+**Expected and observed variant counts for the primary transcript:
 <img width="586" alt="image" src="https://github.com/user-attachments/assets/b372f63e-f76b-4473-b646-fd55e2363700" />
 
 **The following <u>variant table</u> can be exported to ''CSV'', with the following columns and values. The variants included are those in or within 75 base pairs of a coding exon of the primary transcript.
