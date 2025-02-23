@@ -1,10 +1,16 @@
 __TOC__
 
+== Annotation Resource ==
+
+I think gnomAD is so cool! Although it annotates allele frequency and variant callings, and this relates to genes, I wonder if it is close enough to what the assignment is looking for. I honestly enjoyed this assignment though regardless of the grade.
+
+'''Dated:''' ''Saturday, February 22nd, 2025''
+
 == A1 Final Thoughts == 
 
 That was kind of a scramble at the end! I really hope my Rmd compiles for Prof. Isserlin since it did for me. I guess we will see. The html looks good though, so at least there is that.
 
-I really enjoyed the graphing, however my data looks quite weird. I wonder if there was more time if I would better understand what is going on here... I hope to learn more in the next part of the assigment! And I will give myself more time so I am not crunched at the end like I was today lol. School is hard!
+I really enjoyed the graphing, however my data looks quite weird. I wonder if there was more time if I would better understand what is going on here... I hope to learn more in the next part of the assignment! And I will give myself more time so I am not crunched at the end like I was today lol. School is hard!
 
 '''Dated:''' ''Tuesday, February 11th, 2025''
 
