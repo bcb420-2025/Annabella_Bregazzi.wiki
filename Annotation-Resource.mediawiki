@@ -3,13 +3,21 @@ Entry 6 of [[Home#Journal | Journal]]
 = gnomAD =
 
 # '''What sort of data is it? What sort of information does it offer us?'''
-#* The ''Genome Aggregation Database'' ([[gnomAD | https://gnomad.broadinstitute.org/]]) contains exome and genome sequences. All raw data has been processed and variant-called to increase consistency. The dataset contains individuals sequenced using multiple methods, and so varying coverage is incorporated to the variant frequency calculations.
+#* The ''Genome Aggregation Database'' ([[gnomAD | https://gnomad.broadinstitute.org/]]) contains exome and genome sequences. All raw data has been processed and variant-called to increase consistency. The dataset contains individuals sequenced using multiple methods, and so varying coverage is incorporated into the variant frequency calculations.
+#* gnomAD's strength lies in variant interpretation, but there ...
 # '''When and where was it published?'''
-#* Here...
+#* Originally, the ''Exome Aggregation Consortium'' ('''ExAC''') dataset was made publicly available October, 2014 and published on August 17<sup>th</sup>, 2016 in [[Nature | https://www.nature.com/articles/nature19057]]. 
+#* It transitioned into the ''Genome Aggregation Database'' on February 27<sup>th</sup>, 2017 (as '''gnomAD v1.0''') in a publication announced via the [[MacArthur Lab blog | https://macarthurlab.org/2017/02/27/the-genome-aggregation-database-gnomad/]] (the originating team behind the project). 
+#** '''gnomAD''' primarily bested '''ExAC''' in terms of quality control scalability (for both variants and samples). Alignment and variant calling remained largely the same.
+#* The [[latest version | https://gnomad.broadinstitute.org/news/2024-04-gnomad-v4-1/]] ('''gnomAD v4.1''') was published April 19<sup>th</sup>, 2024.
+#* All publications can be found [[here | https://gnomad.broadinstitute.org/publications]].
 # '''Is this annotation set updated regularly or is it a static source?'''
-#* Answer...
+#* '''gnomAD''' is updated and expanded regularly; of which can be found in [[news | https://gnomad.broadinstitute.org/news/]] and the [[changelog | https://gnomad.broadinstitute.org/news/changelog/]]. Both major version updates and non-versioned additions of tools or bug fixes are regularly made (the most recent being [[gnomAD toolbox | https://github.com/broadinstitute/gnomad-toolbox]] incorporated on January 27<sup>th</sup>, 2025).
 # '''Where can I find this data?'''
 #* The full gnomAD datasets are available for download [[here | https://gnomad.broadinstitute.org/downloads]].
+#** As described, the data is available through download via ''Google Cloud Public Datasets'', the ''Registry of Open Data on AWS'', and ''Azure Open Datasets''.
+#** The authors strongly recommend using [[hail | https://hail.is/]] (more notably [[hail utilities for gnomAD | https://github.com/broadinstitute/gnomad_methods]]) when working with '''gnomAD''' data. 
+#*** Although the data is available via [[Cloud Storage Connector | https://hail.is/docs/0.2/cloud/google_cloud.html#reading-from-google-cloud-storage]], it is generally at the stage where downloading the data and working with it locally runs better performance.
 # '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
 #* Data...
 # '''What identifiers are associated with these annotations?'''
@@ -17,11 +25,11 @@ Entry 6 of [[Home#Journal | Journal]]
 
 == Related resources ==
 * Articles
-** [[gnomAD publication | https://onlinelibrary.wiley.com/doi/10.1002/humu.24309]]
+** [[A guide to gnomAD | https://onlinelibrary.wiley.com/doi/10.1002/humu.24309]]
 * Videos
 ** [[gnomAD Tips & Tricks | https://www.broadinstitute.org/videos/mpg-primer-using-gnomad-tips-and-tricks]]
-** [[Using gnomAD to interpret human genetic variation | https://www.broadinstitute.org/videos/gnomad-using-large-genomic-data-sets-interpret-human-genetic-variation]]
-** [[Variant Interpretation with gnomAD | https://rarediseasegenomics.org/blog/six-lessons-for-variant-interpretation]]
+** [[gnomAD to interpret human genetic variation | https://www.broadinstitute.org/videos/gnomad-using-large-genomic-data-sets-interpret-human-genetic-variation]]
+** [[gnomAD for variant interpretation | https://rarediseasegenomics.org/blog/six-lessons-for-variant-interpretation]]
 
 
 [[Annotation Resource | Top of page]]
