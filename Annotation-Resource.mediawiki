@@ -46,7 +46,7 @@ Entry 6 of [[Home#Journal | Journal]] ; Also, see [[other annotation resources |
 <img width="1282" alt="image" src="https://github.com/user-attachments/assets/fa03f2f0-8a6c-42ae-850b-c30eb735f651" />
 **The ''VEP annotations'' and ''HGVS consequences'' are for each variant's most severe mutative consequence.
 **Notably, the ''germline classification'' is sourced from '''ClinVar''' representing clinical significance (in cancerous pathology).
-**As expected, allele frequency statistics are present for each variant.
+**As expected, allele frequency statistics are present for each variant in the latter columns.
 
 
 == Related resources ==
