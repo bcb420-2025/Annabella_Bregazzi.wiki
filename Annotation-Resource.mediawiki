@@ -17,11 +17,37 @@ Entry 6 of [[Home#Journal | Journal]]
 #* The full gnomAD datasets are available for download [[here | https://gnomad.broadinstitute.org/downloads]].
 #** As described, the data is available through download via ''Google Cloud Public Datasets'', the ''Registry of Open Data on AWS'', and ''Azure Open Datasets''.
 #** The authors strongly recommend using [[hail | https://hail.is/]] (more notably [[hail utilities for gnomAD | https://github.com/broadinstitute/gnomad_methods]]) when working with '''gnomAD''' data. 
-#*** Although the data is available via [[Cloud Storage Connector | https://hail.is/docs/0.2/cloud/google_cloud.html#reading-from-google-cloud-storage]], it is generally at the stage where downloading the data and working with it locally runs better performance.
+#*** You can use hail to work with [[data on the cloud | https://hail.is/docs/0.2/hail_on_the_cloud.html]], or to work with data you have downloaded locally.
 # '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
-#* Data...
+#* The primary data formats are:
+#*# ''Hail table'' (for Hail usage)
+#*# ''VCF'' (variant call format)
+#* If downloading via Google, ''BigQuery'' format is available (maintained by Google).
+#* However, the wide range of available data is additionally present in ''BED'' format (for structural variants), ''TSV'' (for coverage), ''.pkl'' or ''.onnx'' (random forest models for genetic ancestry group classification), etc.
 # '''What identifiers are associated with these annotations?'''
-#* Here...
+{| class="wikitable" style="margin:auto"
+! Identifier !! Example (for gene PCSK9) 
+|-
+| Genome Build || GRCh38 / hg38
+|-
+| Ensembl gene ID || ENSG00000169174.11
+|-
+| Ensembl canonical transcript || ENST00000302118.5 / NM_174936.4
+|-
+| Associated Ensembl transcripts || ENST00000673662.1, and 4 more
+|-
+| Region || 1:55039447-55064852
+|}
+
+Expected and observed variant counts for the primary transcript.
+<img width="586" alt="image" src="https://github.com/user-attachments/assets/b372f63e-f76b-4473-b646-fd55e2363700" />
+
+The following <u>variant table</u> can be exported to ''CSV'', with the following columns and values. The variants included are those in or within 75 base pairs of a coding exon.
+<img width="1282" alt="image" src="https://github.com/user-attachments/assets/fa03f2f0-8a6c-42ae-850b-c30eb735f651" />
+The VEP annotations and HGVS consequences are for each variant's most severe consequence.
+
+Notably, the '''germline classification''' is sourced from ''ClinVar'' representing clinical significance (in cancerous pathology).
+
 
 == Related resources ==
 * Articles
