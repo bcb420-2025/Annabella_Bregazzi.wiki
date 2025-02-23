@@ -7,7 +7,7 @@ Entry 6 of [[Home#Journal | Journal]] ; Also, see [[other annotation resources |
 #* gnomAD's strength lies in variant interpretation which can be directed to allele frequency statistics for genes of interest and their associated clinical significance.
 # '''When and where was it published?'''
 #* Originally, the ''Exome Aggregation Consortium'' ('''ExAC''') dataset was made publicly available October, 2014 and published on August 17<sup>th</sup>, 2016 in [[Nature | https://www.nature.com/articles/nature19057]]. 
-#* It transitioned into the ''Genome Aggregation Database'' on February 27<sup>th</sup>, 2017 (as '''gnomAD v1.0''') in a publication announced via the [[MacArthur Lab blog | https://macarthurlab.org/2017/02/27/the-genome-aggregation-database-gnomad/]] (the originating team behind the project). 
+#* It transitioned into the ''Genome Aggregation Database'' ('''gnomAD v1.0''') on February 27<sup>th</sup>, 2017 in a publication announced via the [[MacArthur Lab blog | https://macarthurlab.org/2017/02/27/the-genome-aggregation-database-gnomad/]] (the originating team behind the project). 
 #** '''gnomAD''' primarily bested '''ExAC''' in terms of quality control scalability (for both variants and samples). Alignment and variant calling remained largely the same.
 #* The [[latest version | https://gnomad.broadinstitute.org/news/2024-04-gnomad-v4-1/]] ('''gnomAD v4.1''') was published April 19<sup>th</sup>, 2024.
 #* All publications can be found [[here | https://gnomad.broadinstitute.org/publications]].
@@ -39,14 +39,13 @@ Entry 6 of [[Home#Journal | Journal]] ; Also, see [[other annotation resources |
 | Region || 1:55039447-55064852
 |}
 
-Expected and observed variant counts for the primary transcript.
+**Expected and observed variant counts for the primary transcript.
 <img width="586" alt="image" src="https://github.com/user-attachments/assets/b372f63e-f76b-4473-b646-fd55e2363700" />
 
-The following <u>variant table</u> can be exported to ''CSV'', with the following columns and values. The variants included are those in or within 75 base pairs of a coding exon.
+**The following <u>variant table</u> can be exported to ''CSV'', with the following columns and values. The variants included are those in or within 75 base pairs of a coding exon of the primary transcript.
 <img width="1282" alt="image" src="https://github.com/user-attachments/assets/fa03f2f0-8a6c-42ae-850b-c30eb735f651" />
-The VEP annotations and HGVS consequences are for each variant's most severe consequence.
-
-Notably, the '''germline classification''' is sourced from ''ClinVar'' representing clinical significance (in cancerous pathology).
+**The ''VEP annotations'' and ''HGVS consequences'' are for each variant's most severe mutative consequence.
+**Notably, the ''germline classification'' is sourced from '''ClinVar''' representing clinical significance (in cancerous pathology).
 
 
 == Related resources ==
