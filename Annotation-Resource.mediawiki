@@ -4,7 +4,7 @@ Entry 6 of [[Home#Journal | Journal]] ; Also, see [[other annotation resources |
 
 # '''What sort of data is it? What sort of information does it offer us?'''
 #* The ''Genome Aggregation Database'' ([[gnomAD | https://gnomad.broadinstitute.org/]]) contains exome and genome sequences. All raw data has been processed and variant-called to increase consistency. The dataset contains individuals sequenced using multiple methods, and so varying coverage is incorporated into the variant frequency calculations.
-#* gnomAD's strength lies in variant interpretation which can be directed to allele frequency statistics for genes of interest and their associated pathogenicity.
+#* gnomAD's strength lies in variant interpretation which can be directed to allele frequency statistics for genes of interest and their associated clinical significance.
 # '''When and where was it published?'''
 #* Originally, the ''Exome Aggregation Consortium'' ('''ExAC''') dataset was made publicly available October, 2014 and published on August 17<sup>th</sup>, 2016 in [[Nature | https://www.nature.com/articles/nature19057]]. 
 #* It transitioned into the ''Genome Aggregation Database'' on February 27<sup>th</sup>, 2017 (as '''gnomAD v1.0''') in a publication announced via the [[MacArthur Lab blog | https://macarthurlab.org/2017/02/27/the-genome-aggregation-database-gnomad/]] (the originating team behind the project). 
