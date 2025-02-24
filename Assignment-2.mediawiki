@@ -19,6 +19,12 @@ __TOC__
 ;Familiarizing myself with the assignment
 : The first step is ...
 
+== Conclusion ==
+
+...
+
 == Outlook ==
 
-[[Top of Page | Assignment 2]]
+...
+
+[[Assignment 2 | Top of page]]
