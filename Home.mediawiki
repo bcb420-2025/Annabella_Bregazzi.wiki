@@ -37,5 +37,5 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 |-
 | 7. || [[Annotation Resource | Annotation Resource: gnomAD]] || ''Friday, February 21<sup>st</sup>, 2025''
 |-
-| 8. || [[Assignment 2 | Assignment 2: Differential Expression Analysis || ''Monday, February 24<sup>th</sup>, 2025''
+| 8. || [[Assignment 2 | Assignment 2: Differential Expression Analysis]] || ''Monday, February 24<sup>th</sup>, 2025''
 |}
