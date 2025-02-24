@@ -7,4 +7,5 @@
 *# [[Mock Quiz]]
 *# [[Assignment 1]]
 *# [[Annotation Resource]]
+*# [[Assignment 2]]
 * [[insights!]]
