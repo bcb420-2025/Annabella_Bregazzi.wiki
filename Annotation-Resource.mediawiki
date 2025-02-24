@@ -52,6 +52,7 @@ Entry 7 of [[Home#Journal | Journal]] ; Also, see [[other annotation resources |
 == Related resources ==
 * Articles
 ** [[A guide to gnomAD | https://onlinelibrary.wiley.com/doi/10.1002/humu.24309]]
+** [[FAQ & help information | https://gnomad.broadinstitute.org/help]]
 * Videos
 ** [[gnomAD Tips & Tricks | https://www.broadinstitute.org/videos/mpg-primer-using-gnomad-tips-and-tricks]]
 ** [[gnomAD to interpret human genetic variation | https://www.broadinstitute.org/videos/gnomad-using-large-genomic-data-sets-interpret-human-genetic-variation]]
