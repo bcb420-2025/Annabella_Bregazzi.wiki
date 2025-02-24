@@ -19,7 +19,7 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 
 {| class="wikitable" style="margin:auto"
 |-
-! 
+! '''#'''
 ! style="color:green" | Entry
 ! style="color:red" | Date
 |-
