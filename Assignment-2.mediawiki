@@ -2,7 +2,7 @@ Entry 8 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://g
 
 __TOC__
 
-= Differential Gene Expression Analysis and Preliminary ORA =
+= Differential Expression Analysis and Preliminary ORA =
 
 ;Objective
 : To complete assignment 2.
