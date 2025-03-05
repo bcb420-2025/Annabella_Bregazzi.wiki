@@ -8,4 +8,5 @@
 *# [[Assignment 1]]
 *# [[Annotation Resource]]
 *# [[Assignment 2]]
+*# [[G:Profiler]]
 * [[insights!]]
