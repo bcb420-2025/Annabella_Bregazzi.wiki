@@ -5,7 +5,7 @@ __TOC__
 = G:Profiler =
 
 ;Objective
-: To learn about G:Profiler and complete the journal entry.
+: To learn about ''G:Profiler'' and complete the journal entry.
 
 {| class="wikitable" style="margin:auto"
 |-
