@@ -48,9 +48,9 @@ __TOC__
 |-
 | '''Wiki pathways''' || ''Allograft rejection''
 |}
-:'''2. How many genes are in each of the above genesets returned?'''
+:'''2. How many genes are in each of the above gene-sets returned?'''
 : 
-:: ''T'' represents the testing geneset size, and ''Q'' represents our geneset size.
+:: ''T'' represents the testing gene-set size, and ''Q'' represents our gene-set size.
 {| class="wikitable" style="margin:auto" 
 ! Data Source !! Top Term !! T !! Q
 |-
