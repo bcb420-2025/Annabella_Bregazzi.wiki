@@ -17,7 +17,39 @@ __TOC__
 == Progress ==
 
 ;Familiarizing myself with the assignment
-: The first step is ...
+: This assignment consists of using my normalized expression data to rank my genes according to differential expression. Once this list is ranked, I will perform threshold over-representation analysis to highlight dominant themes in my top set of genes.
+
+;Brief introduction
+: As described, I need to include a brief introduction section with a summary of the normalization results done in [[assignment 1]]. This must include basic statistics from that analysis, including GEO ID.
+
+: This is simple enough, however I needed to clean up the remainder of my assignment 1 which I ran out of time to complete last time.
+
+;Differential Gene Expression
+: Using the MDS plot from [[assignment 1]], I decided to choose these factors for my model design...
+# Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
+# Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And why? How many genes passed correction?
+#* Benjamini Hochberg...
+# Show the amount of differentially expressed genes using an MA plot or a Volcano plot. Highlight genes of interest.
+# Visualize your top hits using a heatmap. Do your conditions cluster together? Explain why or why not.
+
+: Every figure must include proper headings, labels, and a detailed legend! This is something I did not do well in assignment 1, so I made sure to clean this up for this assignment.
+
+;Thresholded over-representation analysis
+: With my significantly up-regulated and down-regulated set of genes, I will go through the following steps to perform the ORA.
+
+# Which method did you choose and why?
+# What annotation data did you use and why? What version of the annotation are you using?
+# How many gene-sets were returned with and what thresholds?
+# Run the analysis using the up-regulated set of genes and down-regulated set of genes separately. How do these results compare to using the whole list (ie. all differentially expressed genes together)?
+
+: Include tables and screenshots of results (with proper headers, labels, legends!).
+: For figures, include a figures directory in the repository and make sure all references to figures are relative in the R markdown notebook.
+
+;Interpretation
+: Relating the results back to the initial data.
+
+# Do the ORA results support conclusions or mechanisms discussed in the original paper?
+# Can you find evidence, ie. publications to support some of the results that you see. How does this evidence support your results?
 
 == Conclusion ==
 
