@@ -1,5 +1,11 @@
 __TOC__
 
+== g:Profiler ==
+
+g:Profiler is a very nice tool. I am anxious to put it into practice with my assignment 2, but I know it will be very insightful! Going to continue onto that step now :)
+
+'''Dated:''' ''Saturday, March 8th, 2025''
+
 == Annotation Resource ==
 
 I think gnomAD is so cool! Although it annotates allele frequency and variant callings, and this relates to genes, I wonder if it is close enough to what the assignment is looking for. I honestly enjoyed this assignment though regardless of the grade.
