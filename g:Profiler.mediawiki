@@ -38,41 +38,66 @@ __TOC__
 
 == Questions ==
 
-:1. What is the top term returned in each data source?
+:'''1. What is the top term returned in each data source?'''
 {| class="wikitable" style="margin:auto" 
 ! Data Source !! Top Term
 |-
-| '''GO biological processes''' || ''Immune system process, immune response''
+| '''GO biological processes''' || ''Immune system process''
 |-
 | '''Reactome''' || ''Immune system''
 |-
 | '''Wiki pathways''' || ''Allograft rejection''
 |}
-:2. How many genes are in each of the above genesets returned?
+:'''2. How many genes are in each of the above genesets returned?'''
+: 
+:: ''T'' represents the testing geneset size, and ''Q'' represents our geneset size.
 {| class="wikitable" style="margin:auto" 
-! Data Source !! Number of genes in geneset
+! Data Source !! Top Term !! T !! Q
 |-
-| '''GO biological processes''' || ''1,138''
+| '''GO:BP''' || ''Immune system process'' || ''2117'' || ''414''
 |-
-| '''Reactome''' || ''142''
+| '''REAC''' || ''Immune system'' || ''2079'' || ''337''
 |-
-| '''Wiki pathways''' || ''65''
+| '''WP''' || ''Allograft rejection'' || ''88'' || ''303''
 |}
-:3. How many genes from our query are found in the above genesets?
-...
-:4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are above 5 and 200 genes in size. Did that change the results?
-...
-:5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-...
-:6. Bonus: The top gene returned for this comparison is ```TFEC``` (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by the g:profiler for our query? What terms is it associated with in g:profiler?
-...
+:'''3. How many genes from our query are found in the above gene-sets?'''
+: 
+:: ''TnQ'' represents the overlap between our gene-set and the test gene-set.
+{| class="wikitable" style="margin:auto" 
+! Source !! Top Term !! TnQ
+|-
+| '''GO:BP''' || ''Immune system process'' || ''260''
+|-
+| '''REAC''' || ''Immune system'' || ''222''
+|-
+| '''WP''' || ''Allograft rejection'' || ''32''
+|}
+:'''4. Change g:profiler settings so that you limit the size of the returned gene-sets. Make sure the returned gene-sets are above 5 and 200 genes in size. Did that change the results?'''
+: 
+:: Yes, this changed the results for GO:BP and REAC, but not for WP.
+{| class="wikitable" style="margin:auto" 
+! Source !! Top Term !! T !! Q !! TnQ
+|-
+| '''GO:BP''' || ''Antigen processing and presentation'' || ''98'' || ''414'' || ''39''
+|-
+| '''REAC''' || ''Immunoregulatory interactions between a Lymphoi...'' || ''181'' || ''337'' || ''47''
+|-
+| '''WP''' || ''Allograft rejection'' || ''88'' || ''303'' || ''32''
+|}
+:'''5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
+: 
+:: I would guess ''Immunoreactive'' since the terms are related to immunity pathways of some sort. The other pathways are ''Mesenchymal'', ''Proliferative'', and ''Differentiated'', all of which do not match the terms as well.
+:'''6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by the g:profiler for our query? What terms is it associated with in g:profiler?'''
+:
+:: ''TFEC'' is not annotated with any pathways returned by our query. On searching for ''ENSG00000105967'' or ''TFEC'', there are no results provided with our specified search parameters.
+:: Searching with every search term selected outputs only the following terms: ''ebv-miR-BART7-3p'', and ''hsa-miR-506-5p'' under the '''MIRNA''' data source.
 
 == Conclusion ==
 
-...
+g:Profiler is a useful tool for aggregating functional profiling to perform gene-set analysis, and is not too difficult to navigate.
 
 == Outlook ==
 
-...
+I am a little bit nervous to follow the coding instructions to perform gene-set analysis and overrepresentation analysis in my second assignment. However, this journal entry has helped me feel more confident about doing this.
 
 [[g:Profiler | Top of page]]
