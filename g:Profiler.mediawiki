@@ -1,0 +1,78 @@
+Entry 9 of [[Home#Journal | Journal]] ; Associated with X
+
+__TOC__
+
+= g:Profiler =
+
+;Objective
+: To learn about ''G:Profiler'' and complete the journal entry.
+
+{| class="wikitable" style="margin:auto"
+|-
+| '''Estimated Time''' || '''Actual Time'''
+|-
+| ''3 hours'' || ''X hours''
+|}
+
+== Progress ==
+
+;Familiarizing myself with the assignment
+: We will be running [[g:profiler | https://biit.cs.ut.ee/gprofiler/gost]] enrichment analysis on [[this list of genes | https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt]] with the following parameters:
+{| class="wikitable" style="margin:auto"
+|-
+| '''Data sources''' || ''Reactome, GO biological processes, Wiki pathways''
+|-
+| '''Multiple hypothesis testing''' || ''Benjamini Hochberg FDR''
+|}
+
+;Familiarizing myself with g:profiler
+: I read through [[detailed instructions on running g:profiler | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gprofiler-from-r.html]]. 
+: I used the [[g:profiler lab module | https://baderlab.github.io/CBW_Pathways_2024/gprofiler-lab.html#gprofiler-lab]] to guide this assignment workflow.
+
+;Running the query
+: After downloading the ''genelist.txt'' and navigating to [[g:GOSt | https://biit.cs.ut.ee/gprofiler/gost]], I uploaded the query, and modified the options. 
+: Under '''Advanced Options''', I set ''Significance Threshold'' to ''Benjamini-Hochberg FDR'' and ''User Threshold'' to ''0.05''.
+: Under '''Data Sources''', I specified ''Reactome, GO biological processes, Wiki pathways, & No electronic GO annotations'' (the latter of which discards less reliable GO annotations), while deselecting the rest.
+: I then pressed '''Run query'''!
+: I had to select ''Select the Ensembl ID with the most GO annotations (for all; first if the same)'', and manually select those with both GO annotations containing 0 GO annotations. I then pressed '''Rerun query'''.
+
+== Questions ==
+
+:1. What is the top term returned in each data source?
+{| class="wikitable" style="margin:auto" 
+! Data Source !! Top Term
+|-
+| '''GO biological processes''' || ''Immune system process, immune response''
+|-
+| '''Reactome''' || ''Immune system''
+|-
+| '''Wiki pathways''' || ''Allograft rejection''
+|}
+:2. How many genes are in each of the above genesets returned?
+{| class="wikitable" style="margin:auto" 
+! Data Source !! Number of genes in geneset
+|-
+| '''GO biological processes''' || ''1,138''
+|-
+| '''Reactome''' || ''142''
+|-
+| '''Wiki pathways''' || ''65''
+|}
+:3. How many genes from our query are found in the above genesets?
+...
+:4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are above 5 and 200 genes in size. Did that change the results?
+...
+:5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+...
+:6. Bonus: The top gene returned for this comparison is ```TFEC``` (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by the g:profiler for our query? What terms is it associated with in g:profiler?
+...
+
+== Conclusion ==
+
+...
+
+== Outlook ==
+
+...
+
+[[g:Profiler | Top of page]]
