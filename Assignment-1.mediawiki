@@ -1,4 +1,4 @@
-Entry 6 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/a1/a1_notebook.Rmd ]] ; And [[html | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A1_ANNABELLA_BREGAZZI.nb.html]]
+Entry 6 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/a1/A1_ANNABELLA_BREGAZZI.Rmd ]] ; And [[html | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/a1/A1_ANNABELLA_BREGAZZI.nb.html]]
 
 __TOC__
 
