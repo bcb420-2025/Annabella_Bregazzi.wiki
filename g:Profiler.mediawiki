@@ -5,7 +5,7 @@ __TOC__
 = g:Profiler =
 
 ;Objective
-: To learn about ''G:Profiler'' and complete the journal entry.
+: To learn about ''g:Profiler'' and complete the journal entry.
 
 {| class="wikitable" style="margin:auto"
 |-
@@ -17,7 +17,7 @@ __TOC__
 == Progress ==
 
 ;Familiarizing myself with the assignment
-: We will be running [[g:profiler | https://biit.cs.ut.ee/gprofiler/gost]] enrichment analysis on [[this list of genes | https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt]] with the following parameters:
+: We will be running [[g:Profiler | https://biit.cs.ut.ee/gprofiler/gost]] enrichment analysis on [[this list of genes | https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt]] with the following parameters:
 {| class="wikitable" style="margin:auto"
 |-
 | '''Data sources''' || ''Reactome, GO biological processes, Wiki pathways''
@@ -25,7 +25,7 @@ __TOC__
 | '''Multiple hypothesis testing''' || ''Benjamini Hochberg FDR''
 |}
 
-;Familiarizing myself with g:profiler
+;Familiarizing myself with g:Profiler
 : I read through [[detailed instructions on running g:profiler | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gprofiler-from-r.html]]. 
 : I used the [[g:profiler lab module | https://baderlab.github.io/CBW_Pathways_2024/gprofiler-lab.html#gprofiler-lab]] to guide this assignment workflow.
 
