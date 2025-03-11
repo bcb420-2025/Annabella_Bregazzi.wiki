@@ -1,4 +1,4 @@
-Entry 8 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/a2/a2_notebook.Rmd ]] ; And [[html | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A2_ANNABELLA_BREGAZZI.nb.html]]
+Entry 8 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A2_ANNABELLA_BREGAZZI.Rmd ]] ; And [[html | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A2_ANNABELLA_BREGAZZI.nb.html]]
 
 __TOC__
 
@@ -11,7 +11,7 @@ __TOC__
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''10 hours'' || ''X hours''
+| ''10 hours'' || ''20 hours''
 |}
 
 == Progress ==
@@ -20,43 +20,71 @@ __TOC__
 : This assignment consists of using my normalized expression data to rank my genes according to differential expression. Once this list is ranked, I will perform threshold over-representation analysis to highlight dominant themes in my top set of genes.
 
 ;Brief introduction
-: As described, I need to include a brief introduction section with a summary of the normalization results done in [[assignment 1]]. This must include basic statistics from that analysis, including GEO ID.
+: As described, I needed to include a brief introduction section with a summary of the normalization results done in [[assignment 1]]. This had to include basic statistics from that analysis, including GEO ID.
 
-: This is simple enough, however I needed to clean up the remainder of my assignment 1 which I ran out of time to complete last time.
+: This was simple enough, however I needed to clean up the remainder of my assignment 1 which I ran out of time to complete last time. I went back to assignment 1 and finished my filtered, and normalized CPM plots to justify my cleaning of the data choices. I added these figures as png's in the <code>figures</code> repository since it would have taken forever for my code to compile if I copied and pasted it into this R markdown.
+
+: I did include my tables of summary statistics and explanations of the motivation of the study and the clinical subtype classifiers of breast cancer used in the groupings.
 
 ;Differential Gene Expression
-: Using the MDS plot from [[assignment 1]], I decided to choose these factors for my model design...
-# Calculate p-values for each of the genes in your expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?
-# Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. Which method did you use? And why? How many genes passed correction?
-#* Benjamini Hochberg...
-# Show the amount of differentially expressed genes using an MA plot or a Volcano plot. Highlight genes of interest.
-# Visualize your top hits using a heatmap. Do your conditions cluster together? Explain why or why not.
+: Using the MDS plot from [[assignment 1]], I decided to create two model designs and follow them to whatever point made sense. I know the original classifiers are four clinical subtypes of breast cancer, but the way they were defined in the study was such that there were binary pairings available to describe them ie. ER +/- and HER2 +/- in every combination (which turns out to be four combinations).
+* So my first model design was all four clinical subtypes independently,
+* And my second model design was two factors, one being ER expression, the other being HER2 expression
 
-: Every figure must include proper headings, labels, and a detailed legend! This is something I did not do well in assignment 1, so I made sure to clean this up for this assignment.
+;Calculate p-values for each gene in the expression set. 
+: I used <code>edgeR</code>'s quasi-likelihood model since it seemed to be the standard for differential expression of RNA-seq data. 
+: There was a large number of significantly differentially expressed genes for both models using p=0.05 as a threshold.  I justified this threshold since it is very standard and I think it makes sense to start with a reasonable threshold and change it if you find it is too lenient or too stringent (to a certain degree).
+;Multiple hypothesis testing - correct your p-values using a multiple hypothesis correction method. 
+: <code>edgeR</code>'s quasi-likelihood fit and test already provided a false-discovery rate, which is Layman's terms for Benjamini-Hochberg multiple hypothesis correction. Since this method already makes the most sense in this case, I stuck with it and justified it as such. I even independently verified using the p.adj.methods that my understanding of Benjamini-Hochberg matched the FDR values returned by <code>edgeR</code>.
+
+
+;Show the amount of differentially expressed genes using an MA plot or a Volcano plot. Highlight genes of interest.
+: I ended up doing both plots for both models which is a lot of models but I created both to see what I could find, and thought I might as well include both. I highlighted genes of interest in the volcano plots pretty easily, but for the MA plots, I felt it was less customizable and so I could only do significance after correction. Even despite this, I much prefer the volcano plots since I think they are cleaner and more informative--and more customizable! Adding legends to both was very simple for these plots.
+
+;Visualize your top hits using a heatmap. Do your conditions cluster together?
+: The heatmaps were very cool, I really liked seeing them work out and having my classification meanings be able to integrate into the heatmaps as annotations! I did one for both of my model designs (the second one only for ER expression since HER2 had no significant genes after correction). ComplexHeatmap R package was very useful.
+
+;Every figure must include proper headings, labels, and a detailed legend!
+: Oh gosh, this is something I did not do well in the first assignment. Going through this assignment was very difficult in terms of adding captions to my plots and tables! I think <code>html_notebook</code>'s cannot parse <code>fig.cap</code> headers which IS WHAT WAS SUGGESTED TO US BY ALL OF THOSE FIGURE READINGS, so I needed to make it an <code>html_document</code> for this, but then I wanted to do the suggested code folding which required an <code>html_notebook</code>, so I chose the lesser of two evils.
 
 ;Thresholded over-representation analysis
-: With my significantly up-regulated and down-regulated set of genes, I will go through the following steps to perform the ORA.
+: With my significantly up-regulated and down-regulated set of genes, I performed the ORA.
 
-# Which method did you choose and why?
-# What annotation data did you use and why? What version of the annotation are you using?
-# How many gene-sets were returned with and what thresholds?
-# Run the analysis using the up-regulated set of genes and down-regulated set of genes separately. How do these results compare to using the whole list (ie. all differentially expressed genes together)?
+; Which method did you choose and why?
+: Obviously g:Profiler and I didn't even really know what to say for why since it seemed the only option LOL.
 
-: Include tables and screenshots of results (with proper headers, labels, legends!).
-: For figures, include a figures directory in the repository and make sure all references to figures are relative in the R markdown notebook.
+; What annotation data did you use and why? What version of the annotation are you using?
+: Since I really didn't have any functional enrichment present, I included more annotation sources than I probably had to. I do not think it hurts though. Finding versions of the software, and the sources was fairly simple.
+
+; How many gene-sets were returned with and what thresholds?
+: I was procrastinating this one while writing this assignment, but it was not too bad. I don't really understand how to use this information to choose proper thresholds for my analysis specifically, but I guess the point of this exercise was to emphasize that it is important to consider this.
+
+; Run the analysis using the up-regulated set of genes and down-regulated set of genes separately. How do these results compare to using the whole list (ie. all differentially expressed genes together)?
+: This was actually much easier than I expected it to be. It was a little bit disappointing since my up-regulated genes overshadowed my down-regulated genes and appeared in the combination, so it did not tell me as much. It was still a useful exercise and good practice.
+
+; AGAIN, proper headers, labels, and legends!
+; For figures, include a figures directory in the repository and make sure all references to figures are relative in the R markdown notebook.
+: I think my figures were relative to the current directory? I struggled a bit with this earlier on--I think it had something to do with <code>knitR</code> being unable to materialize tildes. I put it in reference to the home directories and it appeared to be working for me. Regardless of this, I know the <code>nb.html</code> loaded these figures just fine.
 
 ;Interpretation
-: Relating the results back to the initial data.
+: There were only two interpretation questions here. I have my table of contents that now moves with you as you go through the paper, so I think that is more than enough to allow the reader to jump through my paper to the questions that were asked (since there is a header present in the TOC for each question section of the assignment).
 
-# Do the ORA results support conclusions or mechanisms discussed in the original paper?
-# Can you find evidence, ie. publications to support some of the results that you see. How does this evidence support your results?
+* Do the ORA results support conclusions or mechanisms discussed in the original paper?
+** It was disappointing, my research paper barely touched on this bulk RNA-seq. The paper was doing very cool things by looking at various single cell RNA-seqs of different types of cells in quantifiable space to each other. The paper honestly used the bulk RNA-seq data collected to say that it failed to capture the specificity the single RNA-seq did LOL! So yea my paper had really no strong correlation with my findings.
+* Can you find evidence, ie. publications to support some of the results that you see. How does this evidence support your results?
+** I did find evidence supporting some of my significant differentially expressed genes after correction, and this was very exciting! Not only did evidence supporting that these genes are differentially expressed between ER (estrogen) overexpressive and lack thereof subtypes of clinical cancer, but the direction of up-regulation matched my findings too!
+** In terms of functional enrichment, there was very little cohesiveness to my results of the ORA. As such, it was difficult to say whether research supports this or not. There is likely information on the functional differences between the clinical subtypes, but I do not know how that relates to Gene Ontology terms and functionality. My highest point, NOT BY A WIDE MARGIN, was cadherin-binding which is definitely associated with breast cancer! BUT it is so vague that I do not think saying that has any merit to it. It is like saying cell proliferation is associated with breast cancer. Like its associated with every cancer and everything. I felt out of my depth here to describe the value of this.
 
 == Conclusion ==
 
-...
+I actually finished this assignment in time and felt comfortable handing it in! I still was rushed towards the end, but I feel so much better about this assignment. I know my code is clean, and the report content itself is clean and flows nicely.
+
+In terms of DE analysis, <code>edgeR</code> is very useful and clean in calculating significant differential expression and even providing valid FDR Benjamini-Hochberg corrections. The results of this DE analysis provided me with some insightful results!
+
+In terms of ORA, I really found it difficult, and maybe it was just the dataset that did not have any special functional outcome. I won't count it out, but it was not as exciting as the DE analysis.
 
 == Outlook ==
 
-...
+I am looking forwards to assignment 3!!! Genuinely this time....
 
 [[Assignment 2 | Top of page]]
