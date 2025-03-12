@@ -1,1 +1,23 @@
+Entry 10 of [[Home#Journal | Journal]]
+
+__TOC__
+
 = GSEA =
+
+;Objective
+: To learn about ''GSEA'' and complete the journal entry.
+
+{| class="wikitable" style="margin:auto"
+|-
+| '''Estimated Time''' || '''Actual Time'''
+|-
+| ''3 hours'' || ''X hours''
+|}
+
+== Progress ==
+
+== Conclusion ==
+
+== Outlook ==
+
+[[GSEA | Top of Page]]
