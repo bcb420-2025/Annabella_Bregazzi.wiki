@@ -9,4 +9,5 @@
 *# [[Annotation Resource]]
 *# [[Assignment 2]]
 *# [[g:Profiler]]
+*# [[GSEA]]
 * [[insights!]]
