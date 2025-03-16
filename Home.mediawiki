@@ -39,7 +39,7 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 |-
 | 8. || [[Assignment 2 | Assignment 2: DE Analysis & ORA]] || ''Monday, February 24<sup>th</sup>, 2025''
 |-
-| 9. || [[g:Profiler | g:Profiler Gene-set Analysis]] || ''Wednesday, March 5<sup>th</sup>, 2025''
+| 9. || [[g:Profiler | g:Profiler (Gene-Set Analysis)]] || ''Wednesday, March 5<sup>th</sup>, 2025''
 |-
 | 10. || [[GSEA | GSEA]] || ''Wednesday, March 12<sup>th</sup>, 2025''
 |}
