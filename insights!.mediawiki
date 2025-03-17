@@ -1,5 +1,11 @@
 __TOC__
 
+== GSEA ==
+
+GSEA IS REALLY ANNOYING ME NOT BECAUSE IT IS BAD AT ALL, JUST THE GMT FILE HAS DUPLICATES BUT I FOLLOWED ALL OF THE INSTRUCTIONS PROPERLY (I THINK). :(
+
+'''Dated:''' ''Sunday, March 16th, 2025''
+
 == g:Profiler ==
 
 g:Profiler is a very nice tool. I am anxious to put it into practice with my assignment 2, but I know it will be very insightful! Going to continue onto that step now :)
