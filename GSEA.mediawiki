@@ -51,7 +51,7 @@ Human_GOBP_AllPathways_noPFOCR_no_GO_iea_January_04_2025_symbol.gmt
 : Under ''Tools'', there is a ''GSEAPreRanked''. My ''gmt'' file was not loading correctly due to duplicates. At this point, I found [[notes | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] on running GSEA from R, so I opened a container to try this way.
 
 ;Running GSEA from within R
-: I made [[this R script]] to follow the [[notes | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] and run GSEA from R, but I ran into the same problem again!!!
+: I made [[this R script | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/gsea/gsea.R]] to follow the [[notes | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] and run GSEA from R, but I ran into the same problem again!!!
 
 : FINALLY, I ended up scrapping the version of the ''January 5, 2025'' gmt file I was using and used the latest release, which is ''March 1, 2025'' and my command did not immediately crash due to duplicates!
 
