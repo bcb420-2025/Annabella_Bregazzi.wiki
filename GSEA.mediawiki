@@ -24,7 +24,7 @@ __TOC__
 |-
 | Minimum Gene-Set Size || 15
 |-
-| GeneSet Permutation || ?
+| GeneSet Permutations || 1000
 |}
 
 : I needed to use [[GSEA | https://www.gsea-msigdb.org/gsea/]] to perform a ''GSEA pre-ranked analysis''.
@@ -61,7 +61,61 @@ Human_GOBP_AllPathways_noPFOCR_no_GO_iea_January_04_2025_symbol.gmt
 
 == Questions ==
 
-...
+
+# '''Explain the reasons for using each of the above parameters.'''
+#* Maximum Gene-Set Size : for ...
+#* Minimum Gene-Set Size : for ...
+#* Gene-Set Permutations : for ...
+# '''What is the top gene set returned for the <u>Mesenchymal</u> and <u>Immunoreactive</u> sub type?'''
+#* <u>Mesenchymal</u>'s top gene-set is 
+```
+HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+```
+#* <u>Immunoreactive</u>'s top gene-set is 
+```
+HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE
+```
+
+: {| class="wikitable" style="margin:auto"
+|+ Top gene set
+|-
+|  
+
+{| class="wikitable" style="margin:auto"
+|+ Mesenchymal
+|-
+| ''pvalue'' || 0.000
+|-
+| ''ES'' || 0.86477774
+|-
+| ''NES'' || 2.5465863
+|-
+| ''FDR'' || 0.000
+|-
+| ''# genes in leading edge'' || 145
+|-
+| ''top gene'' || FBN1
+|}
+
+|| 
+
+{| class="wikitable" style="margin:auto"
+|+ Immunoreactive
+|-
+| ''pvalue'' || 0.000
+|-
+| ''ES'' || -0.8557666
+|-
+| ''NES'' || -2.8944414
+|-
+| ''FDR'' || 0.000
+|-
+| ''# genes in leading edge'' || 79
+|-
+| ''top gene'' || PROCR
+|}
+
+|}
 
 == Conclusion ==
 
