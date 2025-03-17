@@ -48,7 +48,7 @@ Human_GOBP_AllPathways_noPFOCR_no_GO_iea_January_04_2025_symbol.gmt
 
 <img width="1109" alt="image" src="https://github.com/user-attachments/assets/41fb2b7f-079a-430b-959d-bce55e13f758" />
 
-: Under ''Tools'', there is a ''GSEAPreRanked''. My ''gmt'' file was not downloading correctly. At this point, I found [[notes | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] on running GSEA from R, so I opened a container to try this way.
+: Under ''Tools'', there is a ''GSEAPreRanked''. My ''gmt'' file was not loading correctly due to duplicates. At this point, I found [[notes | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] on running GSEA from R, so I opened a container to try this way.
 
 ;Running GSEA from within R
 : 
