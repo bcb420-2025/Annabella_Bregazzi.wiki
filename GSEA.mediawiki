@@ -61,28 +61,27 @@ Human_GOBP_AllPathways_noPFOCR_no_GO_iea_January_04_2025_symbol.gmt
 
 == Questions ==
 
-
 # '''Explain the reasons for using each of the above parameters.'''
-#* Maximum Gene-Set Size : for ...
-#* Minimum Gene-Set Size : for ...
-#* Gene-Set Permutations : for ...
+#* ''Maximum Gene-Set Size'' : having a maximum gene-set size constrains our gene-sets to have less than the maximum gene-set size since large gene-set sizes can artificially inflate scores by having a larger influence on a select few genes.
+#* ''Minimum Gene-Set Size'' : having a minimum gene-set size constrains our gene-sets to have more than the minimum gene-set size since smaller gene-set sizes can be more prone to spurious results and provide less information.
+#* ''Gene-Set Permutations'' : this value denotes the number of times the phenotype labels and/or gene labels are randomly shuffled by the algorithm will do to recalculate the enrichment score for a gene set to refine significance by providing more information on the probability of observing an enrichment score by chance.
 # '''What is the top gene set returned for the <u>Mesenchymal</u> and <u>Immunoreactive</u> sub type?'''
 #* <u>Mesenchymal</u>'s top gene-set is 
 ```
 HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 ```
-#* <u>Immunoreactive</u>'s top gene-set is 
+** <u>Immunoreactive</u>'s top gene-set is 
 ```
 HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE
 ```
 
 : {| class="wikitable" style="margin:auto"
-|+ Top gene set
+|+ Top gene set information
 |-
 |  
 
 {| class="wikitable" style="margin:auto"
-|+ Mesenchymal
+|+ <u>Mesenchymal</u> (''Epithelial Mesenchymal Transition'')
 |-
 | ''pvalue'' || 0.000
 |-
@@ -100,7 +99,7 @@ HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESP
 || 
 
 {| class="wikitable" style="margin:auto"
-|+ Immunoreactive
+|+ <u>Immunoreactive</u> (''Interferon Alpha Response'')
 |-
 | ''pvalue'' || 0.000
 |-
@@ -119,10 +118,12 @@ HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESP
 
 == Conclusion ==
 
-...
+: The ''index.html'' and all of its corresponding links were such an incredible interface and had all of the information you could imagine instantly accessible through clicks. I was in awe of how cool it was to see the result of ''GSEA''.
+
+: I believe the app interface would have worked if I downloaded the differently dated file (which I ended up doing programmatically), but through R is quite nice and although navigating to the ''index.html'' is a little bit tricky, once you are there, EVERYTHING is at your fingertips! 
 
 == Outlook ==
 
-...
+: Now that I think I have a grasp on how to use ''GSEA'' (since it WAS frustrating to get working ''at first''), I am excited to use it for assignment 3! Wow! That is such a great tool.
 
 [[GSEA | Top of page]]
