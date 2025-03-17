@@ -16,7 +16,44 @@ __TOC__
 
 == Progress ==
 
-...
+;Understanding where to start
+: Given [[this selection of ranks | https://download.baderlab.org/EM_Genesets/]] and [[these genesets | https://download.baderlab.org/EM_Genesets/]], and the following parameters
+{| class="wikitable" style="margin:auto"
+|-
+| Maximum Gene-Set Size || 200
+|-
+| Minimum Gene-Set Size || 15
+|-
+| GeneSet Permutation || ?
+|}
+
+: I needed to use [[GSEA | https://www.gsea-msigdb.org/gsea/]] to perform a ''GSEA pre-ranked analysis''.
+
+: I knew to navigate to the correct ranks file, I had to choose the entry dated ''January 4, 2025'' and select ''Human'', however at [[this point | https://download.baderlab.org/EM_Genesets/January_04_2025/Human/]], I was unsure where to go.
+
+: The instructions say to choose <u>only GO BP</u> with <u>no GO IEA and pathways</u> (the latter of which I find a bit ambiguous). After clicking on the ''versions.txt'', I discovered ''PFOCR''s refer to ''WikiPathways'', which I am assuming is what <u>pathways</u> means here.
+
+: I do know the rank file is correct, and it contains HUGO gene symbols, so I opted to select ''symbol'' and then 
+
+```
+Human_GOBP_AllPathways_noPFOCR_no_GO_iea_January_04_2025_symbol.gmt
+```
+
+: for my gene-set.
+
+;Installing GSEA software
+: I navigated to [[GSEA | https://www.gsea-msigdb.org/gsea/downloads.jsp]] and installed the zip for my Mac OS. Upon installation, the app opened immediately, there was no other setup necessary.
+
+;Navigating the application
+
+<img width="1109" alt="image" src="https://github.com/user-attachments/assets/41fb2b7f-079a-430b-959d-bce55e13f758" />
+
+: Under ''Tools'', there is a ''GSEAPreRanked''. My ''gmt'' file was not downloading correctly. At this point, I found [[notes | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] on running GSEA from R, so I opened a container to try this way.
+
+;Running GSEA from within R
+: 
+
+
 
 == Questions ==
 
