@@ -57,7 +57,7 @@ Human_GOBP_AllPathways_noPFOCR_no_GO_iea_January_04_2025_symbol.gmt
 
 : I am waiting for the command to run and just hoping it does not fail on me after this long-awaited success.
 
-
+: The command finally completed and did not take as long as I expected it to. It saved my ''gsea_output.txt'' in the top-level directory, but that was not a concern of mine given that it worked finally!
 
 == Questions ==
 
