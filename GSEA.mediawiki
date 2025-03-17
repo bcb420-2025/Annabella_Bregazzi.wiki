@@ -1,4 +1,4 @@
-Entry 10 of [[Home#Journal | Journal]]
+Entry 10 of [[Home#Journal | Journal]] ; Associated with [[R script | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/gsea/gsea.R]]
 
 __TOC__
 
@@ -11,7 +11,7 @@ __TOC__
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''3 hours'' || ''X hours''
+| ''3 hours'' || ''3 hours''
 |}
 
 == Progress ==
