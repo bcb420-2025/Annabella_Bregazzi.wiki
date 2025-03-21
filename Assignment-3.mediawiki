@@ -1,0 +1,32 @@
+Entry 11 of [[Home#Journal | Journal]] ; Associated with [[ RNotebook | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A3_ANNABELLA_BREGAZZI.Rmd ]] ; And [[html | https://github.com/bcb420-2025/Annabella_Bregazzi/blob/main/A3_ANNABELLA_BREGAZZI.nb.html]]
+
+__TOC__
+
+= Dataset Pathway and Network Analysis =
+
+;Objective
+: To complete assignment 3.
+
+{| class="wikitable" style="margin:auto"
+|-
+| '''Estimated Time''' || '''Actual Time'''
+|-
+| ''20 hours'' || ''x hours''
+|}
+
+== Progress ==
+
+;Familiarizing myself with the assignment
+: This assignment consists of using the ranked data I generated in [[Assignment 2]] to perform a non-thresholded pathway analysis, and then to summarize and visualize these results using Cytoscape and the Enrichment map pipeline. 
+
+...
+
+== Conclusion ==
+
+...
+
+== Outlook ==
+
+...
+
+[[Assignment 3 | Top of page]]
