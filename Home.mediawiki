@@ -23,7 +23,7 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 ! style="color:green" | Entry
 ! style="color:red" | Date
 |-
-| 1. || [[Prep | Account set-up and preparatory materials]] || ''Tuesday, January 7<sup>th</sup>, 2025''
+| 1. || [[Prep | Account Set-up and Preparatory Materials]] || ''Tuesday, January 7<sup>th</sup>, 2025''
 |-
 | 2. || [[Docker | Getting started with Docker]] || ''Tuesday, January 7<sup>th</sup>, 2025''
 |-
@@ -43,7 +43,7 @@ The course describes a Full Disclosure Policy, which I find to be fair and more 
 |-
 | 10. || [[GSEA | GSEA (Gene-Set Enrichment Analysis)]] || ''Wednesday, March 12<sup>th</sup>, 2025''
 |-
-| 11. || [[Assignment 3 | Assignment 3: Pathways & Network Analysis]] || ''Friday, March 21<sup>st</sup>, 2025''
+| 11. || [[Assignment 3 | Assignment 3: Pathway & Network Analysis]] || ''Friday, March 21<sup>st</sup>, 2025''
 |}
 
 [[Home | Top of page]]
