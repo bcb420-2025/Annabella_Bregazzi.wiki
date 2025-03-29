@@ -19,6 +19,12 @@ __TOC__
 ;Familiarizing myself with the assignment
 : This assignment consists of using the ranked data I generated in [[Assignment 2]] to perform a non-thresholded pathway analysis, and then to summarize and visualize these results using Cytoscape and the Enrichment map pipeline. 
 
+;Summarizing for an introduction
+: I really disliked the child chunk option for displaying the prior notebooks within your notebook. Instead, I chose to write my own introduction that was a modified version of the one I used for assignment 2. I felt this gave me more control over the flow of my report and allowed me to add the proper figure legends and titles that I received feedback on for assignment 2 which were STILL NOT RIGHT ;-;
+
+;GSEA via R
+: As I determined in [[GSEA]], the [[suggested reading | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] on using GSEA from within R was very helpful, so I knew where I wanted to get with regards to my starting point. On the completion of [[Assignment 2]], I had ranked my gene-sets before performing the Thresholded Over-Representation Analysis, so I wanted to convert this to a ''.gmt'' for a clean starting point and ease of reproducibility in codifying my analysis. I knew the introduction should bring me up to this point and describe the process of ranking the gene-sets, which I did using <code>edgeR</code>'s <code>Quasi-Likelihood Model</code> for two different model designs.
+
 ...
 
 == Conclusion ==
