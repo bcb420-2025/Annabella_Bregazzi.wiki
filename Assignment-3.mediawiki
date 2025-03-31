@@ -45,6 +45,10 @@ __TOC__
 
 == Outlook ==
 
-...
+: I was pretty upset about this journal entry being the culmination of my bioinformatics degree, however it has really grown on me. I enjoyed making the journal clean, and organized.
+
+: And as fate would have it, in my peptide discovery machine learning job, I was advised to create and document my programming and research using an electronic lab notebook--which follows this idea so closely. This really has been a nice way to end my degree and I have many nice feelings about writing documents like this. It almost inspires me to create a blog myself, maybe a part of my personal website I have been planning to make since forever ago xD
+
+: Since I use github in my computer science jobs, and I plan to take this account with me throughout my career, it is very nice to have this repository I made as part of this course. I will be able to look back on it years from now :)
 
 [[Assignment 3 | Top of page]]
