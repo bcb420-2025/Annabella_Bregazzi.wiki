@@ -19,11 +19,23 @@ __TOC__
 ;Familiarizing myself with the assignment
 : This assignment consists of using the ranked data I generated in [[Assignment 2]] to perform a non-thresholded pathway analysis, and then to summarize and visualize these results using Cytoscape and the Enrichment map pipeline. 
 
+;Reviewing my assignment 2 mistakes
+: I was docked again for my captions not being descriptive enough. It seems I did not understand the discussion board post about assignment 1 thoroughly enough. I have declarative titles, but I was missing the methods and statistics section of the captions, as per [[this guide | https://www.internationalscienceediting.com/how-to-write-a-figure-caption/]] provided to me by the TA who graded my work. I actually really appreciate this article since it seems to clear up what I was missing in my captions.
+
+: The other removal of my marks was not having enough comments in-line with my code in certain sections. This does not seem too difficult a thing to fix, but I will have to remember to thoroughly comment my code in every code block.
+
+: On a separate but related note, I saw in the forum that performing the GSEA and Cytoscape portion of the analyses programmatically would earn extra marks, so I wanted to be sure to incorporate this into my final assignment.
+
 ;Summarizing for an introduction
 : I really disliked the child chunk option for displaying the prior notebooks within your notebook. Instead, I chose to write my own introduction that was a modified version of the one I used for assignment 2. I felt this gave me more control over the flow of my report and allowed me to add the proper figure legends and titles that I received feedback on for assignment 2 which were STILL NOT RIGHT ;-;
 
 ;GSEA via R
 : As I determined in [[GSEA]], the [[suggested reading | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html]] on using GSEA from within R was very helpful, so I knew where I wanted to get with regards to my starting point. On the completion of [[Assignment 2]], I had ranked my gene-sets before performing the Thresholded Over-Representation Analysis, so I wanted to convert this to a ''.gmt'' for a clean starting point and ease of reproducibility in codifying my analysis. I knew the introduction should bring me up to this point and describe the process of ranking the gene-sets, which I did using <code>edgeR</code>'s <code>Quasi-Likelihood Model</code> for two different model designs.
+
+: I was able to run GSEA programmatically for both of my model designs, and made sure to include code checking if the files are already downloaded before re-running the command (since it takes a bit of time to run).
+
+;Cytoscape via R
+: Similarly with GSEA, the [[suggested reading | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/create-enrichment-map-from-r-with-gsea-results.html]] on using Cytoscape to create an enrichment map from GSEA results aligned perfectly with this next task. Professor Isserlin is saving me, yet again.
 
 ...
 
