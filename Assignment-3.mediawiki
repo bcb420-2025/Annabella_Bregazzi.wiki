@@ -11,7 +11,7 @@ __TOC__
 |-
 | '''Estimated Time''' || '''Actual Time'''
 |-
-| ''20 hours'' || ''x hours''
+| ''20 hours'' || ''20 hours''
 |}
 
 == Progress ==
@@ -37,11 +37,15 @@ __TOC__
 ;Cytoscape via R
 : Similarly with GSEA, the [[suggested reading | https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/create-enrichment-map-from-r-with-gsea-results.html]] on using Cytoscape to create an enrichment map from GSEA results aligned perfectly with this next task. Professor Isserlin is saving me, yet again.
 
-...
+;Networking
+: The networks you can produce are very cool. I struggled a bit since I had to install additional applications not listed in the instructions to be able to perform the analyses required; namely <code>AutoAnnotate</code> and additional databases <code>String</code> and <code>GeneCrazy</code> (I definitely got the name wrong on that last one). Once I had that working though, it was super cool. The networks are very interesting to play around with and look at!
+
+;Interpretation
+: My results were not very interesting. I had my final themes suggesting Protein Synthesis and Electron Transport, which I think are broad EVEN FOR A GENERAL THEME. Despite not having sufficient evidence to draw substantial conclusions from, it was very informative and inspiring to go through this process.
 
 == Conclusion ==
 
-...
+: I really enjoyed this course. This assignment was a rush for me again at the end, but the final networks produced were very cool, and I am much more confident in my 3rd assignment as opposed to my 2nd. I tried my best to give proper captions to the 16 figures and 10 tables I had, but I am not confident this is correct. Similarly, I tried to comment in every section of code, but am not sure I successfully did that. It is a little disappointing that the quality of my work is not graded, but the little corner pieces are. Maybe it is a blessing in disguise, but I wish I got some recognition for running TWO model designs through the entire pipeline.
 
 == Outlook ==
 
